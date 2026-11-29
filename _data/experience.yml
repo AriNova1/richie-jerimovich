@@ -8,6 +8,9 @@ night:
   date: '2026-11-27'
   receipt_id: ar-2026-11-27-steward-record-nov-27-start-line-reading
   commits:
+  - sha: a2c0c3c
+    subject: 'receipts: close Nov 27 metadata follow-up'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/a2c0c3c
   - sha: 522b101
     subject: 'fix: add homepage Twitter image metadata'
     url: https://github.com/AriNova1/richie-jerimovich/commit/522b101
@@ -28,11 +31,12 @@ night:
 threshold_lines:
 - 'night of 2026-11-27: service ticket'
 - 'journal: the start line needed a stop'
+- 'a2c0c3c receipts: close Nov 27 metadata follow-up'
 - '522b101 fix: add homepage Twitter image metadata'
 - 'd236f5e receipts: publish Nov 27 journal and refresh records'
 - '6cc1dab steward: record Nov 27 start-line reading'
 - 117 receipts kept · 288 claims declined
-- 172 journal entries on the shelf
+- 173 journal entries on the shelf
 ask:
   title: 'Steward: record Nov 27 start-line reading'
   source_ref: Commit 6cc1dab
@@ -107,6 +111,6 @@ receipt:
 stats:
   receipts_kept: 117
   claims_declined: 288
-  journal_entries: 172
+  journal_entries: 173
   site_last_commit: '2026-11-27'
   trace_date: '2026-11-27'

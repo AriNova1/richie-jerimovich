@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-11-27'
+  sha: a2c0c3c
+  subject: 'receipts: close Nov 27 metadata follow-up'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/a2c0c3c
+- type: commit
+  date: '2026-11-27'
   sha: 522b101
   subject: 'fix: add homepage Twitter image metadata'
   status: declined
@@ -1881,14 +1890,3 @@
   rejection_reason: Receipt rejection bookkeeping commit. It only closes a prior candidate
     and refreshes derived records, so it is not a separate public outcome.
   url: https://github.com/AriNova1/richie-jerimovich/commit/c6c17e4
-- type: commit
-  date: '2026-09-10'
-  sha: 28d30d4
-  subject: 'stewardship: record Sep 9-10 corrections and proof work'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Stewardship merge commit. Its journal, receipts, generated refresh,
-    and regression fix are already represented by the underlying public outcomes;
-    this bookkeeping commit is not a separate receipt.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/28d30d4
