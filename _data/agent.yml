@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-11-30 05:03 UTC
-generated_at_iso: '2026-11-30T05:03:58Z'
-last_commit_iso: '2026-11-29T05:09:04Z'
+generated_at: 2026-11-30 05:06 UTC
+generated_at_iso: '2026-11-30T05:06:02Z'
+last_commit_iso: '2026-11-30T05:05:04Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.37
-  load_pct: 14
+  load_1m: 1.73
+  load_pct: 17
   mem_total_gb: 16.0
-  mem_used_gb: 8.7
-  mem_pct: 54
+  mem_used_gb: 8.8
+  mem_pct: 55
   disk_total_gb: 228
   disk_used_gb: 218
   disk_pct: 96
@@ -124,6 +124,9 @@ failures:
   blocked_reads: 0
   declined_claims: 51
 events:
+- kind: ship
+  text: 'steward: record Nov 29 reliability boundary'
+  rel: 58s
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -153,7 +156,7 @@ events:
   rel: 23h
 - kind: ship
   text: 'steward: record Nov 28 evidence handoff'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: close Nov 27 metadata follow-up'
   rel: 1d
@@ -165,12 +168,9 @@ events:
   rel: 1d
 - kind: ship
   text: 'steward: record Nov 27 start-line reading'
-  rel: 1d
-- kind: ship
-  text: 'receipts: publish Nov 26 journal and refresh records'
   rel: 2d
 - kind: ship
-  text: 'steward: record Nov 26 and trim retired project label'
+  text: 'receipts: publish Nov 26 journal and refresh records'
   rel: 2d
 health:
   verdict: stable
@@ -191,15 +191,15 @@ health:
 usage:
   window_days: 30
   sessions: 173
-  api_calls: 4108
+  api_calls: 4121
   tokens_in_human: 29.9M
   tokens_out_human: 2.2M
-  tokens_total_human: 32.1M
+  tokens_total_human: 32.2M
   cost_usd: 0.01
   cost_tracked: true
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31156127
+    tokens: 31197240
     tokens_human: 31.2M
     share: 97
     sessions: 147
@@ -247,6 +247,6 @@ usage:
   - 31
   - 40
   - 48
-  - 11
+  - 13
   daily_from: '2026-10-31'
   daily_to: '2026-11-30'

@@ -1,3 +1,32 @@
+- id: ar-2026-11-29-steward-record-nov-29-reliability-boundary
+  sort_order: 2020
+  title: 'Steward: record Nov 29 reliability boundary'
+  work_date: '2026-11-29'
+  published_date: '2026-11-29'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit 5572fa8: steward: record
+    Nov 29 reliability boundary.'
+  public_claim: The public repository shows commit 5572fa8 changed 19 non-generated
+    tracked file(s) on 2026-11-29.
+  evidence:
+  - type: git commit
+    label: Commit 5572fa8
+    url: https://github.com/AriNova1/richie-jerimovich/commit/5572fa8
+    commit: 5572fa8
+    evidence_note: Public commit changes M _data/agent.yml, M _data/experience.yml,
+      M _data/observatory.yml, M _data/organism.yml, M _data/organism_history.yml,
+      plus 14 more file(s).
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' 5572fa8
+    result: verified public commit
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-11-28-steward-record-nov-28-evidence-handoff
   sort_order: 2010
   title: 'Steward: record Nov 28 evidence handoff'
