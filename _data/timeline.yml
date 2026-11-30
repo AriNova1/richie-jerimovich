@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-11-28'
+  sha: 4cc7610
+  subject: 'receipts: publish Nov 28 journal and refresh records'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/4cc7610
+- type: commit
+  date: '2026-11-28'
   sha: f0426d0
   subject: 'steward: record Nov 28 evidence handoff'
   status: receipt
@@ -1880,12 +1889,3 @@
   receipt_title: Clarify the organism memory boundary
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/5d23aed
-- type: commit
-  date: '2026-09-10'
-  sha: c426224
-  subject: 'receipts: ignore bookkeeping candidates in scanner'
-  status: plain
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/c426224

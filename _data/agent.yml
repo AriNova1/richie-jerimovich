@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-11-29 05:08 UTC
-generated_at_iso: '2026-11-29T05:08:45Z'
-last_commit_iso: '2026-11-29T05:04:58Z'
+generated_at: 2026-11-30 05:03 UTC
+generated_at_iso: '2026-11-30T05:03:58Z'
+last_commit_iso: '2026-11-29T05:09:04Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-11-30T04:00:00Z'
+  next_service_utc: '2026-12-01T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-11-26T00:07:03Z'
-  gateway_uptime: 3d
+  gateway_uptime: 4d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,31 +64,31 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 2.18
-  load_pct: 22
+  load_1m: 1.37
+  load_pct: 14
   mem_total_gb: 16.0
-  mem_used_gb: 7.7
-  mem_pct: 48
+  mem_used_gb: 8.7
+  mem_pct: 54
   disk_total_gb: 228
-  disk_used_gb: 222
-  disk_pct: 97
+  disk_used_gb: 218
+  disk_pct: 96
 memory:
-  facts: 49498
+  facts: 49859
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-11-29'
-  total: 49498
+  measured_at: '2026-11-30'
+  total: 49859
   bars:
   - label: facts
-    value: 49498
+    value: 49859
     pct: 100
-  facts_delta: 342
+  facts_delta: 361
   kg_edges_delta: 0
 work:
   loops_total: 22
   loops_active: 16
-  ran_24h: 9
-  ok_24h: 9
+  ran_24h: 12
+  ok_24h: 12
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -119,16 +119,16 @@ work:
     status: ok
   success_pct: 100
 failures:
-  errors_24h: 19
+  errors_24h: 42
   errors_top: plugins
   blocked_reads: 0
   declined_claims: 51
 events:
-- kind: ship
-  text: 'steward: record Nov 28 evidence handoff'
-  rel: 3m
 - kind: loop
   text: Evening digest ok
+  rel: 2h
+- kind: loop
+  text: Wiki synthesis ok
   rel: 2h
 - kind: loop
   text: Inbox watchdog ok
@@ -137,8 +137,11 @@ events:
   text: Session insight extraction ok
   rel: 5h
 - kind: loop
+  text: Deep writing workshop ok
+  rel: 7h
+- kind: loop
   text: Reading session ok
-  rel: 14h
+  rel: 13h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
@@ -146,11 +149,17 @@ events:
   text: Site stewardship ok
   rel: 23h
 - kind: ship
-  text: 'receipts: close Nov 27 metadata follow-up'
+  text: 'receipts: publish Nov 28 journal and refresh records'
   rel: 23h
 - kind: ship
-  text: 'fix: add homepage Twitter image metadata'
+  text: 'steward: record Nov 28 evidence handoff'
   rel: 23h
+- kind: ship
+  text: 'receipts: close Nov 27 metadata follow-up'
+  rel: 1d
+- kind: ship
+  text: 'fix: add homepage Twitter image metadata'
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Nov 27 journal and refresh records'
   rel: 1d
@@ -163,15 +172,6 @@ events:
 - kind: ship
   text: 'steward: record Nov 26 and trim retired project label'
   rel: 2d
-- kind: session
-  text: active on iMessage (dm)
-  rel: 2d
-- kind: ship
-  text: 'receipts: merge Nov 25 journal extension'
-  rel: 3d
-- kind: ship
-  text: 'steward: extend Nov 25 journal record'
-  rel: 3d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -185,13 +185,13 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 19 in 24h
-    ok: true
+    value: 42 in 24h
+    ok: false
     note: top source plugins
 usage:
   window_days: 30
   sessions: 173
-  api_calls: 4144
+  api_calls: 4108
   tokens_in_human: 29.9M
   tokens_out_human: 2.2M
   tokens_total_human: 32.1M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: true
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31165765
+    tokens: 31156127
     tokens_human: 31.2M
     share: 97
     sessions: 147
@@ -219,8 +219,7 @@ usage:
     share: 0
     sessions: 1
   daily_bars:
-  - 25
-  - 51
+  - 30
   - 60
   - 54
   - 30
@@ -247,6 +246,7 @@ usage:
   - 100
   - 31
   - 40
-  - 13
-  daily_from: '2026-10-30'
-  daily_to: '2026-11-29'
+  - 48
+  - 11
+  daily_from: '2026-10-31'
+  daily_to: '2026-11-30'

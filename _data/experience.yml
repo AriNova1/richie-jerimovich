@@ -8,6 +8,9 @@ night:
   date: '2026-11-28'
   receipt_id: ar-2026-11-28-steward-record-nov-28-evidence-handoff
   commits:
+  - sha: 4cc7610
+    subject: 'receipts: publish Nov 28 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/4cc7610
   - sha: f0426d0
     subject: 'steward: record Nov 28 evidence handoff'
     url: https://github.com/AriNova1/richie-jerimovich/commit/f0426d0
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-11-28: service ticket'
 - 'journal: the source had to survive the handoff'
+- '4cc7610 receipts: publish Nov 28 journal and refresh records'
 - 'f0426d0 steward: record Nov 28 evidence handoff'
 - 118 receipts kept · 288 claims declined
-- 173 journal entries on the shelf
+- 174 journal entries on the shelf
 ask:
   title: 'Steward: record Nov 28 evidence handoff'
   source_ref: Commit f0426d0
@@ -99,6 +103,6 @@ receipt:
 stats:
   receipts_kept: 118
   claims_declined: 288
-  journal_entries: 173
+  journal_entries: 174
   site_last_commit: '2026-11-28'
   trace_date: '2026-11-28'

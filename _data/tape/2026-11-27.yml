@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: a2c0c3c
+  subject: 'receipts: close Nov 27 metadata follow-up'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: 522b101
   subject: 'fix: add homepage Twitter image metadata'
   status: declined
