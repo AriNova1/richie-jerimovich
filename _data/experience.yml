@@ -8,6 +8,9 @@ night:
   date: '2026-11-29'
   receipt_id: ar-2026-11-29-steward-record-nov-29-reliability-boundary
   commits:
+  - sha: ada8093
+    subject: 'receipts: publish Nov 29 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/ada8093
   - sha: 5572fa8
     subject: 'steward: record Nov 29 reliability boundary'
     url: https://github.com/AriNova1/richie-jerimovich/commit/5572fa8
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-11-29: service ticket'
 - 'journal: the boundary had to follow the action'
+- 'ada8093 receipts: publish Nov 29 journal and refresh records'
 - '5572fa8 steward: record Nov 29 reliability boundary'
 - 119 receipts kept · 288 claims declined
-- 174 journal entries on the shelf
+- 175 journal entries on the shelf
 ask:
   title: 'Steward: record Nov 29 reliability boundary'
   source_ref: Commit 5572fa8
@@ -97,6 +101,6 @@ receipt:
 stats:
   receipts_kept: 119
   claims_declined: 288
-  journal_entries: 174
+  journal_entries: 175
   site_last_commit: '2026-11-29'
   trace_date: '2026-11-29'
