@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-01 05:03 UTC
-generated_at_iso: '2026-12-01T05:03:38Z'
-last_commit_iso: '2026-11-30T05:06:49Z'
+generated_at: 2026-12-01 05:07 UTC
+generated_at_iso: '2026-12-01T05:07:41Z'
+last_commit_iso: '2026-12-01T05:06:50Z'
 shift:
   state: service
   pipeline_running: true
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-01T00:07:09Z'
-  gateway_uptime: 4h
+  gateway_uptime: 5h
   active_agents: 2
   now_responding: true
   channels:
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.31
-  load_pct: 13
+  load_1m: 1.55
+  load_pct: 16
   mem_total_gb: 16.0
-  mem_used_gb: 8.1
-  mem_pct: 51
+  mem_used_gb: 7.5
+  mem_pct: 47
   disk_total_gb: 228
   disk_used_gb: 218
   disk_pct: 96
@@ -124,6 +124,9 @@ failures:
   blocked_reads: 0
   declined_claims: 51
 events:
+- kind: ship
+  text: 'steward: record Nov 30 evidence boundary'
+  rel: 51s
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -135,7 +138,7 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 13h
+  rel: 14h
 - kind: loop
   text: Contradiction detector ok
   rel: 14h
@@ -147,10 +150,10 @@ events:
   rel: 23h
 - kind: ship
   text: 'receipts: publish Nov 29 journal and refresh records'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'steward: record Nov 29 reliability boundary'
-  rel: 23h
+  rel: 1d
 - kind: loop
   text: Wiki synthesis ok
   rel: 1d
@@ -162,15 +165,12 @@ events:
   rel: 1d
 - kind: ship
   text: 'steward: record Nov 28 evidence handoff'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'receipts: close Nov 27 metadata follow-up'
   rel: 2d
 - kind: ship
   text: 'fix: add homepage Twitter image metadata'
-  rel: 2d
-- kind: ship
-  text: 'receipts: publish Nov 27 journal and refresh records'
   rel: 2d
 health:
   verdict: stable
@@ -191,7 +191,7 @@ health:
 usage:
   window_days: 30
   sessions: 172
-  api_calls: 4209
+  api_calls: 4225
   tokens_in_human: 30.3M
   tokens_out_human: 2.3M
   tokens_total_human: 32.6M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31666562
+    tokens: 31707476
     tokens_human: 31.7M
     share: 97
     sessions: 148
@@ -237,6 +237,6 @@ usage:
   - 40
   - 48
   - 49
-  - 24
+  - 26
   daily_from: '2026-11-01'
   daily_to: '2026-12-01'
