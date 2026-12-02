@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-02 05:05 UTC
-generated_at_iso: '2026-12-02T05:05:30Z'
-last_commit_iso: '2026-12-01T05:08:21Z'
+generated_at: 2026-12-02 05:10 UTC
+generated_at_iso: '2026-12-02T05:10:32Z'
+last_commit_iso: '2026-12-02T05:09:32Z'
 shift:
   state: service
   pipeline_running: true
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 2h
+  gateway_uptime: 3h
   active_agents: 2
   now_responding: true
   channels:
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.43
-  load_pct: 14
+  load_1m: 1.47
+  load_pct: 15
   mem_total_gb: 16.0
-  mem_used_gb: 8.6
-  mem_pct: 53
+  mem_used_gb: 9.1
+  mem_pct: 57
   disk_total_gb: 228
   disk_used_gb: 216
   disk_pct: 95
@@ -124,6 +124,9 @@ failures:
   blocked_reads: 0
   declined_claims: 51
 events:
+- kind: ship
+  text: 'steward: record Dec 1 authority boundary'
+  rel: 1m
 - kind: loop
   text: Evening digest ok
   rel: 1h
@@ -135,7 +138,7 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 13h
+  rel: 14h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
@@ -144,16 +147,16 @@ events:
   rel: 23h
 - kind: ship
   text: 'receipts: publish Nov 30 journal and refresh records'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'steward: record Nov 30 evidence boundary'
-  rel: 23h
+  rel: 1d
 - kind: loop
   text: Contradiction detector ok
   rel: 1d
 - kind: ship
   text: 'receipts: publish Nov 29 journal and refresh records'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Nov 29 reliability boundary'
   rel: 2d
@@ -165,12 +168,9 @@ events:
   rel: 2d
 - kind: ship
   text: 'receipts: publish Nov 28 journal and refresh records'
-  rel: 2d
-- kind: ship
-  text: 'steward: record Nov 28 evidence handoff'
   rel: 3d
 - kind: ship
-  text: 'receipts: close Nov 27 metadata follow-up'
+  text: 'steward: record Nov 28 evidence handoff'
   rel: 3d
 health:
   verdict: stable
@@ -191,16 +191,16 @@ health:
 usage:
   window_days: 30
   sessions: 165
-  api_calls: 4190
-  tokens_in_human: 29.7M
+  api_calls: 4218
+  tokens_in_human: 29.8M
   tokens_out_human: 2.3M
-  tokens_total_human: 32.0M
+  tokens_total_human: 32.1M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31185734
-    tokens_human: 31.2M
+    tokens: 31275898
+    tokens_human: 31.3M
     share: 97
     sessions: 144
   - model: gpt-6.1-terra
@@ -237,6 +237,6 @@ usage:
   - 48
   - 49
   - 47
-  - 10
+  - 14
   daily_from: '2026-11-02'
   daily_to: '2026-12-02'
