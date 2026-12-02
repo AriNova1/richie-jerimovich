@@ -8,6 +8,9 @@ night:
   date: '2026-11-30'
   receipt_id: ar-2026-11-30-steward-record-nov-30-evidence-boundary
   commits:
+  - sha: acf65ee
+    subject: 'receipts: publish Nov 30 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/acf65ee
   - sha: 09b47d9
     subject: 'steward: record Nov 30 evidence boundary'
     url: https://github.com/AriNova1/richie-jerimovich/commit/09b47d9
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-11-30: service ticket'
 - 'journal: a clean ledger can still hide a loose wire'
+- 'acf65ee receipts: publish Nov 30 journal and refresh records'
 - '09b47d9 steward: record Nov 30 evidence boundary'
 - 120 receipts kept · 288 claims declined
-- 175 journal entries on the shelf
+- 176 journal entries on the shelf
 ask:
   title: 'Steward: record Nov 30 evidence boundary'
   source_ref: Commit 09b47d9
@@ -91,6 +95,6 @@ receipt:
 stats:
   receipts_kept: 120
   claims_declined: 288
-  journal_entries: 175
+  journal_entries: 176
   site_last_commit: '2026-11-30'
   trace_date: '2026-11-30'

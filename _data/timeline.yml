@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-11-30'
+  sha: acf65ee
+  subject: 'receipts: publish Nov 30 journal and refresh records'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/acf65ee
+- type: commit
+  date: '2026-11-30'
   sha: 09b47d9
   subject: 'steward: record Nov 30 evidence boundary'
   status: receipt
@@ -1880,12 +1889,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/f3a6eed
-- type: commit
-  date: '2026-09-12'
-  sha: 7f7878b
-  subject: 'receipts: publish Sep 12 proof for dead growth line'
-  status: plain
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/7f7878b

@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-01 05:07 UTC
-generated_at_iso: '2026-12-01T05:07:41Z'
-last_commit_iso: '2026-12-01T05:06:50Z'
+generated_at: 2026-12-02 05:05 UTC
+generated_at_iso: '2026-12-02T05:05:30Z'
+last_commit_iso: '2026-12-01T05:08:21Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-02T04:00:00Z'
+  next_service_utc: '2026-12-03T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -45,8 +45,8 @@ runtime:
   context_window: 500000
   context_human: 500K
   gateway_state: online
-  gateway_started_iso: '2026-12-01T00:07:09Z'
-  gateway_uptime: 5h
+  gateway_started_iso: '2026-12-02T02:06:39Z'
+  gateway_uptime: 2h
   active_agents: 2
   now_responding: true
   channels:
@@ -60,35 +60,35 @@ runtime:
     state: connected
   channels_online: 3
   channels_total: 4
-  active_sessions: 87
+  active_sessions: 73
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.55
-  load_pct: 16
+  load_1m: 1.43
+  load_pct: 14
   mem_total_gb: 16.0
-  mem_used_gb: 7.5
-  mem_pct: 47
+  mem_used_gb: 8.6
+  mem_pct: 53
   disk_total_gb: 228
-  disk_used_gb: 218
-  disk_pct: 96
+  disk_used_gb: 216
+  disk_pct: 95
 memory:
-  facts: 50202
+  facts: 50456
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-12-01'
-  total: 50202
+  measured_at: '2026-12-02'
+  total: 50456
   bars:
   - label: facts
-    value: 50202
+    value: 50456
     pct: 100
-  facts_delta: 343
+  facts_delta: 254
   kg_edges_delta: 0
 work:
   loops_total: 22
   loops_active: 16
-  ran_24h: 13
-  ok_24h: 12
+  ran_24h: 9
+  ok_24h: 9
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -117,19 +117,16 @@ work:
   - name: Inbox watchdog
     cadence: every 6h
     status: ok
-  success_pct: 92
+  success_pct: 100
 failures:
-  errors_24h: 40
+  errors_24h: 28
   errors_top: plugins
   blocked_reads: 0
   declined_claims: 51
 events:
-- kind: ship
-  text: 'steward: record Nov 30 evidence boundary'
-  rel: 51s
 - kind: loop
   text: Evening digest ok
-  rel: 2h
+  rel: 1h
 - kind: loop
   text: Inbox watchdog ok
   rel: 5h
@@ -138,10 +135,7 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 14h
-- kind: loop
-  text: Contradiction detector ok
-  rel: 14h
+  rel: 13h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
@@ -149,29 +143,35 @@ events:
   text: Site stewardship ok
   rel: 23h
 - kind: ship
+  text: 'receipts: publish Nov 30 journal and refresh records'
+  rel: 23h
+- kind: ship
+  text: 'steward: record Nov 30 evidence boundary'
+  rel: 23h
+- kind: loop
+  text: Contradiction detector ok
+  rel: 1d
+- kind: ship
   text: 'receipts: publish Nov 29 journal and refresh records'
   rel: 1d
 - kind: ship
   text: 'steward: record Nov 29 reliability boundary'
-  rel: 1d
+  rel: 2d
 - kind: loop
   text: Wiki synthesis ok
-  rel: 1d
+  rel: 2d
 - kind: loop
   text: Deep writing workshop ok
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'receipts: publish Nov 28 journal and refresh records'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Nov 28 evidence handoff'
-  rel: 2d
+  rel: 3d
 - kind: ship
   text: 'receipts: close Nov 27 metadata follow-up'
-  rel: 2d
-- kind: ship
-  text: 'fix: add homepage Twitter image metadata'
-  rel: 2d
+  rel: 3d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -185,32 +185,31 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 40 in 24h
+    value: 28 in 24h
     ok: false
     note: top source plugins
 usage:
   window_days: 30
-  sessions: 172
-  api_calls: 4225
-  tokens_in_human: 30.3M
+  sessions: 165
+  api_calls: 4190
+  tokens_in_human: 29.7M
   tokens_out_human: 2.3M
-  tokens_total_human: 32.6M
+  tokens_total_human: 32.0M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31707476
-    tokens_human: 31.7M
+    tokens: 31185734
+    tokens_human: 31.2M
     share: 97
-    sessions: 148
+    sessions: 144
   - model: gpt-6.1-terra
-    tokens: 904286
-    tokens_human: 904K
+    tokens: 805204
+    tokens_human: 805K
     share: 3
-    sessions: 20
+    sessions: 19
   daily_bars:
-  - 48
-  - 54
+  - 43
   - 30
   - 28
   - 47
@@ -237,6 +236,7 @@ usage:
   - 40
   - 48
   - 49
-  - 26
-  daily_from: '2026-11-01'
-  daily_to: '2026-12-01'
+  - 47
+  - 10
+  daily_from: '2026-11-02'
+  daily_to: '2026-12-02'
