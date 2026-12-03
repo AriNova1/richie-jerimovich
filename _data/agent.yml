@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-03 05:02 UTC
-generated_at_iso: '2026-12-03T05:02:22Z'
-last_commit_iso: '2026-12-02T05:10:56Z'
+generated_at: 2026-12-03 05:05 UTC
+generated_at_iso: '2026-12-03T05:05:08Z'
+last_commit_iso: '2026-12-03T05:04:13Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,13 +64,13 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 2.37
-  load_pct: 24
+  load_1m: 1.89
+  load_pct: 19
   mem_total_gb: 16.0
-  mem_used_gb: 13.2
-  mem_pct: 83
+  mem_used_gb: 13.1
+  mem_pct: 82
   disk_total_gb: 228
-  disk_used_gb: 219
+  disk_used_gb: 220
   disk_pct: 96
 memory:
   facts: 50803
@@ -124,9 +124,12 @@ failures:
   blocked_reads: 0
   declined_claims: 51
 events:
+- kind: ship
+  text: 'steward: record Dec 2 witness boundary'
+  rel: 55s
 - kind: loop
   text: Evening digest ok
-  rel: 1h
+  rel: 2h
 - kind: loop
   text: Inbox watchdog ok
   rel: 5h
@@ -162,15 +165,12 @@ events:
   rel: 2d
 - kind: ship
   text: 'steward: record Nov 29 reliability boundary'
-  rel: 2d
+  rel: 3d
 - kind: loop
   text: Wiki synthesis ok
   rel: 3d
 - kind: loop
   text: Deep writing workshop ok
-  rel: 3d
-- kind: ship
-  text: 'receipts: publish Nov 28 journal and refresh records'
   rel: 3d
 health:
   verdict: stable
@@ -191,7 +191,7 @@ health:
 usage:
   window_days: 30
   sessions: 189
-  api_calls: 4290
+  api_calls: 4305
   tokens_in_human: 29.8M
   tokens_out_human: 2.3M
   tokens_total_human: 32.1M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31099864
+    tokens: 31147960
     tokens_human: 31.1M
     share: 97
     sessions: 155
@@ -237,6 +237,6 @@ usage:
   - 49
   - 47
   - 77
-  - 10
+  - 12
   daily_from: '2026-11-03'
   daily_to: '2026-12-03'

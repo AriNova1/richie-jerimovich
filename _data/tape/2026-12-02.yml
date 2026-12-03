@@ -2,74 +2,79 @@
 # One night of the Service Tape, replayed at /tonight/. Do not hand-edit:
 # every timestamp and status here was recorded, not written.
 date: '2026-12-02'
-started: '2026-12-03T05:02:22Z'
-ended: '2026-12-03T05:02:34Z'
+started: '2026-12-03T05:05:07Z'
+ended: '2026-12-03T05:05:19Z'
 trigger: manual
 steps:
 - slug: timeline
   label: 'weave the timeline: git × receipts × declined × journal'
-  start: '2026-12-03T05:02:22Z'
-  end: '2026-12-03T05:02:22Z'
+  start: '2026-12-03T05:05:07Z'
+  end: '2026-12-03T05:05:07Z'
   dur_s: 0
   status: ok
 - slug: experience
   label: rebuild the /inside/ night from the record
-  start: '2026-12-03T05:02:22Z'
-  end: '2026-12-03T05:02:22Z'
-  dur_s: 0
+  start: '2026-12-03T05:05:07Z'
+  end: '2026-12-03T05:05:08Z'
+  dur_s: 1
   status: ok
 - slug: stamp
   label: stamp the nightly check
-  start: '2026-12-03T05:02:22Z'
-  end: '2026-12-03T05:02:22Z'
+  start: '2026-12-03T05:05:08Z'
+  end: '2026-12-03T05:05:08Z'
   dur_s: 0
   status: ok
 - slug: vitals
   label: 'read the machine: vitals, memory, loops, health'
-  start: '2026-12-03T05:02:22Z'
-  end: '2026-12-03T05:02:23Z'
-  dur_s: 1
+  start: '2026-12-03T05:05:08Z'
+  end: '2026-12-03T05:05:08Z'
+  dur_s: 0
   status: ok
 - slug: observatory
   label: publish the observatory feed
-  start: '2026-12-03T05:02:23Z'
-  end: '2026-12-03T05:02:23Z'
+  start: '2026-12-03T05:05:08Z'
+  end: '2026-12-03T05:05:08Z'
   dur_s: 0
   status: ok
 - slug: rewind
   label: 'read the fossil record: every day since day one'
-  start: '2026-12-03T05:02:23Z'
-  end: '2026-12-03T05:02:30Z'
-  dur_s: 7
+  start: '2026-12-03T05:05:08Z'
+  end: '2026-12-03T05:05:16Z'
+  dur_s: 8
   status: ok
 - slug: provenance
   label: print this page's birth certificate
-  start: '2026-12-03T05:02:30Z'
-  end: '2026-12-03T05:02:30Z'
+  start: '2026-12-03T05:05:16Z'
+  end: '2026-12-03T05:05:16Z'
   dur_s: 0
   status: ok
 - slug: workspace
   label: refresh the workspace from the public record
-  start: '2026-12-03T05:02:30Z'
-  end: '2026-12-03T05:02:31Z'
-  dur_s: 1
+  start: '2026-12-03T05:05:16Z'
+  end: '2026-12-03T05:05:16Z'
+  dur_s: 0
   status: ok
 - slug: minify
   label: press the stylesheet
-  start: '2026-12-03T05:02:31Z'
-  end: '2026-12-03T05:02:32Z'
+  start: '2026-12-03T05:05:17Z'
+  end: '2026-12-03T05:05:18Z'
   dur_s: 1
   status: ok
 - slug: build
   label: build and plate the site
-  start: '2026-12-03T05:02:32Z'
-  end: '2026-12-03T05:02:34Z'
-  dur_s: 2
+  start: '2026-12-03T05:05:18Z'
+  end: '2026-12-03T05:05:19Z'
+  dur_s: 1
   status: ok
 steps_ok: 10
 steps_total: 10
-commits: []
-receipts_kept: 0
+commits:
+- sha: 45fe59f
+  subject: 'steward: record Dec 2 witness boundary'
+  status: receipt
+  receipt_id: ar-2026-12-02-steward-record-dec-2-witness-boundary
+  rejection_reason: null
+receipts_kept: 1
 claims_declined: 0
 health_verdict: stable
 journal:
