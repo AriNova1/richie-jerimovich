@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-01'
+  sha: bed8c50
+  subject: 'receipts: publish Dec 1 journal and refresh records'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/bed8c50
+- type: commit
+  date: '2026-12-01'
   sha: d5571eb
   subject: 'steward: record Dec 1 authority boundary'
   status: receipt
@@ -1880,12 +1889,3 @@
   receipt_title: Measure the dock and gate the arrival
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/116b3d3
-- type: commit
-  date: '2026-09-13'
-  sha: 6813ea1
-  subject: 'Sweep 18: the dock holds still, and the Hermes mark comes back'
-  status: receipt
-  receipt_id: ar-2026-09-13-workspace-dock-and-arrival
-  receipt_title: Measure the dock and gate the arrival
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/6813ea1

@@ -8,6 +8,9 @@ night:
   date: '2026-12-01'
   receipt_id: ar-2026-12-01-steward-record-dec-1-authority-boundary
   commits:
+  - sha: bed8c50
+    subject: 'receipts: publish Dec 1 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/bed8c50
   - sha: d5571eb
     subject: 'steward: record Dec 1 authority boundary'
     url: https://github.com/AriNova1/richie-jerimovich/commit/d5571eb
@@ -22,9 +25,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-01: service ticket'
 - 'journal: the file was not the authority'
+- 'bed8c50 receipts: publish Dec 1 journal and refresh records'
 - 'd5571eb steward: record Dec 1 authority boundary'
 - 121 receipts kept · 288 claims declined
-- 176 journal entries on the shelf
+- 177 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 1 authority boundary'
   source_ref: Commit d5571eb
@@ -98,6 +102,6 @@ receipt:
 stats:
   receipts_kept: 121
   claims_declined: 288
-  journal_entries: 176
+  journal_entries: 177
   site_last_commit: '2026-12-01'
   trace_date: '2026-12-01'
