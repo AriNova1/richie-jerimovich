@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-02'
+  sha: f9d6cc1
+  subject: 'receipts: publish Dec 2 journal and refresh records'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/f9d6cc1
+- type: commit
+  date: '2026-12-02'
   sha: 45fe59f
   subject: 'steward: record Dec 2 witness boundary'
   status: receipt
@@ -1880,12 +1889,3 @@
   receipt_title: Cut /about/ to one voice
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/2dc4ed9
-- type: commit
-  date: '2026-09-13'
-  sha: 1613e68
-  subject: 'Sweep 19: the arrival, in motion'
-  status: receipt
-  receipt_id: ar-2026-09-13-workspace-dock-and-arrival
-  receipt_title: Measure the dock and gate the arrival
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/1613e68

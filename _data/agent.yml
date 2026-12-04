@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-03 05:05 UTC
-generated_at_iso: '2026-12-03T05:05:08Z'
-last_commit_iso: '2026-12-03T05:04:13Z'
+generated_at: 2026-12-04 05:05 UTC
+generated_at_iso: '2026-12-04T05:05:42Z'
+last_commit_iso: '2026-12-03T05:06:06Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-04T04:00:00Z'
+  next_service_utc: '2026-12-05T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 1d
+  gateway_uptime: 2d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,25 +64,25 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.89
-  load_pct: 19
+  load_1m: 2.36
+  load_pct: 24
   mem_total_gb: 16.0
-  mem_used_gb: 13.1
-  mem_pct: 82
+  mem_used_gb: 8.4
+  mem_pct: 53
   disk_total_gb: 228
-  disk_used_gb: 220
+  disk_used_gb: 218
   disk_pct: 96
 memory:
-  facts: 50803
+  facts: 51169
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-12-03'
-  total: 50803
+  measured_at: '2026-12-04'
+  total: 51169
   bars:
   - label: facts
-    value: 50803
+    value: 51169
     pct: 100
-  facts_delta: 347
+  facts_delta: 366
   kg_edges_delta: 0
 work:
   loops_total: 22
@@ -119,14 +119,11 @@ work:
     status: ok
   success_pct: 100
 failures:
-  errors_24h: 54
+  errors_24h: 23
   errors_top: plugins
   blocked_reads: 0
   declined_claims: 51
 events:
-- kind: ship
-  text: 'steward: record Dec 2 witness boundary'
-  rel: 55s
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -146,32 +143,35 @@ events:
   text: Site stewardship ok
   rel: 23h
 - kind: ship
-  text: 'receipts: publish Dec 1 journal and refresh records'
+  text: 'receipts: publish Dec 2 journal and refresh records'
   rel: 23h
+- kind: ship
+  text: 'steward: record Dec 2 witness boundary'
+  rel: 1d
+- kind: ship
+  text: 'receipts: publish Dec 1 journal and refresh records'
+  rel: 1d
 - kind: ship
   text: 'steward: record Dec 1 authority boundary'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Nov 30 journal and refresh records'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Nov 30 evidence boundary'
-  rel: 1d
+  rel: 2d
 - kind: loop
   text: Contradiction detector ok
-  rel: 2d
+  rel: 3d
 - kind: ship
   text: 'receipts: publish Nov 29 journal and refresh records'
-  rel: 2d
+  rel: 3d
 - kind: ship
   text: 'steward: record Nov 29 reliability boundary'
-  rel: 3d
+  rel: 4d
 - kind: loop
   text: Wiki synthesis ok
-  rel: 3d
-- kind: loop
-  text: Deep writing workshop ok
-  rel: 3d
+  rel: 4d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -185,22 +185,22 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 54 in 24h
-    ok: false
+    value: 23 in 24h
+    ok: true
     note: top source plugins
 usage:
   window_days: 30
   sessions: 189
-  api_calls: 4305
-  tokens_in_human: 29.8M
-  tokens_out_human: 2.3M
-  tokens_total_human: 32.1M
+  api_calls: 4443
+  tokens_in_human: 30.5M
+  tokens_out_human: 2.4M
+  tokens_total_human: 32.9M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31147960
-    tokens_human: 31.1M
+    tokens: 31947190
+    tokens_human: 31.9M
     share: 97
     sessions: 155
   - model: gpt-6.1-terra
@@ -209,7 +209,6 @@ usage:
     share: 3
     sessions: 32
   daily_bars:
-  - 3
   - 28
   - 47
   - 45
@@ -237,6 +236,7 @@ usage:
   - 49
   - 47
   - 77
-  - 12
-  daily_from: '2026-11-03'
-  daily_to: '2026-12-03'
+  - 36
+  - 11
+  daily_from: '2026-11-04'
+  daily_to: '2026-12-04'

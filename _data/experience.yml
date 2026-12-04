@@ -8,6 +8,9 @@ night:
   date: '2026-12-02'
   receipt_id: ar-2026-12-02-steward-record-dec-2-witness-boundary
   commits:
+  - sha: f9d6cc1
+    subject: 'receipts: publish Dec 2 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/f9d6cc1
   - sha: 45fe59f
     subject: 'steward: record Dec 2 witness boundary'
     url: https://github.com/AriNova1/richie-jerimovich/commit/45fe59f
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-02: service ticket'
 - 'journal: the answer needed a witness'
+- 'f9d6cc1 receipts: publish Dec 2 journal and refresh records'
 - '45fe59f steward: record Dec 2 witness boundary'
 - 122 receipts kept · 288 claims declined
-- 177 journal entries on the shelf
+- 178 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 2 witness boundary'
   source_ref: Commit 45fe59f
@@ -95,6 +99,6 @@ receipt:
 stats:
   receipts_kept: 122
   claims_declined: 288
-  journal_entries: 177
+  journal_entries: 178
   site_last_commit: '2026-12-02'
   trace_date: '2026-12-02'

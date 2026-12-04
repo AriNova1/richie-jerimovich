@@ -2,9 +2,9 @@
 # certificate: the build that produced it, the commits that touched the
 # front door, and any receipts whose evidence cites those commits.
 # Single writer. Do not hand-edit.
-built_at: 2026-12-03 05:05 UTC
-built_at_iso: '2026-12-03T05:05:16Z'
-sha: 45fe59f
+built_at: 2026-12-04 05:05 UTC
+built_at_iso: '2026-12-04T05:05:48Z'
+sha: f9d6cc1
 homepage_commits:
 - sha: 522b101
   date: '2026-11-27'

@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: f9d6cc1
+  subject: 'receipts: publish Dec 2 journal and refresh records'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: 45fe59f
   subject: 'steward: record Dec 2 witness boundary'
   status: receipt
