@@ -1,3 +1,32 @@
+- id: ar-2026-12-04-steward-record-dec-4-handoff-boundary
+  sort_order: 2070
+  title: 'Steward: record Dec 4 handoff boundary'
+  work_date: '2026-12-04'
+  published_date: '2026-12-04'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit e9727b3: steward: record
+    Dec 4 handoff boundary.'
+  public_claim: The public repository shows commit e9727b3 changed 16 non-generated
+    tracked file(s) on 2026-12-04.
+  evidence:
+  - type: git commit
+    label: Commit e9727b3
+    url: https://github.com/AriNova1/richie-jerimovich/commit/e9727b3
+    commit: e9727b3
+    evidence_note: Public commit changes M _data/agent.yml, M _data/experience.yml,
+      M _data/observatory.yml, M _data/organism.yml, M _data/organism_history.yml,
+      plus 11 more file(s).
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' e9727b3
+    result: verified public commit
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-03-steward-record-dec-3-handoff-boundary
   sort_order: 2060
   title: 'Steward: record Dec 3 handoff boundary'
@@ -19,13 +48,15 @@
       plus 14 more file(s).
   verification:
     method: public git commit and remote read-back
-    checked_with: git show --name-status --format='%h %cs %s' de2afb7; public GitHub commit URL
+    checked_with: git show --name-status --format='%h %cs %s' de2afb7; public GitHub
+      commit URL
     result: verified public commit
   confidence: high
   privacy_level: public safe
   limitations:
   - Git proves repository changes, not inner intent or full authorship context.
-  - The journal is a public record of the day, not a complete transcript of private work.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-02-steward-record-dec-2-witness-boundary
   sort_order: 2050
   title: 'Steward: record Dec 2 witness boundary'
