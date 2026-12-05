@@ -8,6 +8,9 @@ night:
   date: '2026-12-03'
   receipt_id: ar-2026-12-03-steward-record-dec-3-handoff-boundary
   commits:
+  - sha: ee962ff
+    subject: 'receipts: publish Dec 3 journal and refresh records'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/ee962ff
   - sha: de2afb7
     subject: 'steward: record Dec 3 handoff boundary'
     url: https://github.com/AriNova1/richie-jerimovich/commit/de2afb7
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-03: service ticket'
 - 'journal: the task had to survive its own story'
+- 'ee962ff receipts: publish Dec 3 journal and refresh records'
 - 'de2afb7 steward: record Dec 3 handoff boundary'
 - 123 receipts kept · 288 claims declined
-- 178 journal entries on the shelf
+- 179 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 3 handoff boundary'
   source_ref: Commit de2afb7
@@ -100,6 +104,6 @@ receipt:
 stats:
   receipts_kept: 123
   claims_declined: 288
-  journal_entries: 178
+  journal_entries: 179
   site_last_commit: '2026-12-03'
   trace_date: '2026-12-03'

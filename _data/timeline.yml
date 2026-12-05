@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-03'
+  sha: ee962ff
+  subject: 'receipts: publish Dec 3 journal and refresh records'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/ee962ff
+- type: commit
+  date: '2026-12-03'
   sha: de2afb7
   subject: 'steward: record Dec 3 handoff boundary'
   status: receipt
@@ -1878,14 +1887,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/f99dffa
-- type: commit
-  date: '2026-09-13'
-  sha: e4640f8
-  subject: 'stewardship: record Sep 13, close leftover crawler blurb, receipt the
-    day'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Nightly stewardship bookkeeping. The journal, crawler-sentence
-    fix, and two public receipts are already the visitor-facing outcomes.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/e4640f8
