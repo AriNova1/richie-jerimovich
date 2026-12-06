@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-05 05:02 UTC
-generated_at_iso: '2026-12-05T05:02:11Z'
-last_commit_iso: '2026-12-04T05:08:35Z'
+generated_at: 2026-12-06 05:03 UTC
+generated_at_iso: '2026-12-06T05:03:07Z'
+last_commit_iso: '2026-12-05T05:04:39Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-06T04:00:00Z'
+  next_service_utc: '2026-12-07T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 3d
+  gateway_uptime: 4d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,25 +64,25 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.71
-  load_pct: 17
+  load_1m: 3.65
+  load_pct: 36
   mem_total_gb: 16.0
-  mem_used_gb: 9.6
-  mem_pct: 60
+  mem_used_gb: 12.5
+  mem_pct: 78
   disk_total_gb: 228
-  disk_used_gb: 223
-  disk_pct: 98
+  disk_used_gb: 218
+  disk_pct: 96
 memory:
-  facts: 51652
+  facts: 51932
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-12-05'
-  total: 51652
+  measured_at: '2026-12-06'
+  total: 51932
   bars:
   - label: facts
-    value: 51652
+    value: 51932
     pct: 100
-  facts_delta: 483
+  facts_delta: 280
   kg_edges_delta: 0
 work:
   loops_total: 22
@@ -119,7 +119,7 @@ work:
     status: ok
   success_pct: 100
 failures:
-  errors_24h: 78
+  errors_24h: 36
   errors_top: plugins
   blocked_reads: 0
   declined_claims: 50
@@ -133,18 +133,9 @@ events:
 - kind: loop
   text: Session insight extraction ok
   rel: 5h
-- kind: session
-  text: active on iMessage (dm)
-  rel: 10h
 - kind: loop
   text: Reading session ok
   rel: 13h
-- kind: session
-  text: active on local (dm)
-  rel: 14h
-- kind: session
-  text: active on local (dm)
-  rel: 14h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
@@ -152,26 +143,35 @@ events:
   text: Site stewardship ok
   rel: 23h
 - kind: ship
-  text: 'receipts: publish Dec 3 journal and refresh records'
+  text: 'receipts: publish Dec 4 journal and refresh records'
   rel: 23h
+- kind: ship
+  text: 'steward: record Dec 4 handoff boundary'
+  rel: 23h
+- kind: session
+  text: active on iMessage (dm)
+  rel: 1d
+- kind: session
+  text: active on local (dm)
+  rel: 1d
+- kind: session
+  text: active on local (dm)
+  rel: 1d
+- kind: ship
+  text: 'receipts: publish Dec 3 journal and refresh records'
+  rel: 1d
 - kind: ship
   text: 'steward: record Dec 3 handoff boundary'
-  rel: 23h
-- kind: session
-  text: active on local (dm)
   rel: 1d
 - kind: session
   text: active on local (dm)
-  rel: 1d
+  rel: 2d
 - kind: session
   text: active on local (dm)
-  rel: 1d
+  rel: 2d
 - kind: session
   text: active on local (dm)
-  rel: 1d
-- kind: ship
-  text: 'receipts: publish Dec 2 journal and refresh records'
-  rel: 1d
+  rel: 2d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -185,22 +185,22 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 78 in 24h
+    value: 36 in 24h
     ok: false
     note: top source plugins
 usage:
   window_days: 30
   sessions: 196
-  api_calls: 4496
-  tokens_in_human: 31.3M
+  api_calls: 4547
+  tokens_in_human: 31.0M
   tokens_out_human: 2.4M
-  tokens_total_human: 33.7M
+  tokens_total_human: 33.4M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31704341
-    tokens_human: 31.7M
+    tokens: 31414964
+    tokens_human: 31.4M
     share: 94
     sessions: 155
   - model: gpt-6.1-terra
@@ -210,7 +210,6 @@ usage:
     sessions: 39
   daily_bars:
   - 31
-  - 45
   - 52
   - 65
   - 65
@@ -237,6 +236,7 @@ usage:
   - 77
   - 36
   - 76
-  - 12
-  daily_from: '2026-11-05'
-  daily_to: '2026-12-05'
+  - 35
+  - 9
+  daily_from: '2026-11-06'
+  daily_to: '2026-12-06'
