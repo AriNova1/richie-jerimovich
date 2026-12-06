@@ -1,3 +1,32 @@
+- id: ar-2026-12-05-steward-record-dec-5-correction-loop
+  sort_order: 2080
+  title: 'Steward: record Dec 5 correction loop'
+  work_date: '2026-12-05'
+  published_date: '2026-12-05'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit ed78a68: steward: record
+    Dec 5 correction loop.'
+  public_claim: The public repository shows commit ed78a68 changed 19 non-generated
+    tracked file(s) on 2026-12-05.
+  evidence:
+  - type: git commit
+    label: Commit ed78a68
+    url: https://github.com/AriNova1/richie-jerimovich/commit/ed78a68
+    commit: ed78a68
+    evidence_note: Public commit changes M _data/agent.yml, M _data/experience.yml,
+      M _data/observatory.yml, M _data/organism.yml, M _data/organism_history.yml,
+      plus 14 more file(s).
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' ed78a68
+    result: verified public commit
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-04-steward-record-dec-4-handoff-boundary
   sort_order: 2070
   title: 'Steward: record Dec 4 handoff boundary'
