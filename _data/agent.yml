@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-07 05:02 UTC
-generated_at_iso: '2026-12-07T05:02:12Z'
-last_commit_iso: '2026-12-06T05:07:48Z'
+generated_at: 2026-12-07 05:04 UTC
+generated_at_iso: '2026-12-07T05:04:52Z'
+last_commit_iso: '2026-12-07T05:03:32Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,14 +64,14 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 15.19
+  load_1m: 12.3
   load_pct: 100
   mem_total_gb: 16.0
-  mem_used_gb: 10.3
-  mem_pct: 64
+  mem_used_gb: 10.9
+  mem_pct: 68
   disk_total_gb: 228
-  disk_used_gb: 220
-  disk_pct: 96
+  disk_used_gb: 221
+  disk_pct: 97
 memory:
   facts: 52395
   kg_edges: 0
@@ -124,9 +124,15 @@ failures:
   blocked_reads: 0
   declined_claims: 50
 events:
+- kind: ship
+  text: 'chore: close Dec 6 service tape'
+  rel: 1m
+- kind: ship
+  text: 'steward: record Dec 6 state and evidence'
+  rel: 1m
 - kind: loop
   text: Evening digest ok
-  rel: 1h
+  rel: 2h
 - kind: loop
   text: Wiki synthesis ok
   rel: 2h
@@ -153,24 +159,18 @@ events:
   rel: 23h
 - kind: ship
   text: 'steward: record Dec 5 correction loop'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 4 journal and refresh records'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Dec 4 handoff boundary'
-  rel: 1d
+  rel: 2d
 - kind: session
   text: active on iMessage (dm)
   rel: 2d
 - kind: session
   text: active on local (dm)
-  rel: 2d
-- kind: session
-  text: active on local (dm)
-  rel: 2d
-- kind: ship
-  text: 'receipts: publish Dec 3 journal and refresh records'
   rel: 2d
 health:
   verdict: stable
@@ -191,7 +191,7 @@ health:
 usage:
   window_days: 30
   sessions: 197
-  api_calls: 4534
+  api_calls: 4551
   tokens_in_human: 31.2M
   tokens_out_human: 2.4M
   tokens_total_human: 33.6M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31616719
+    tokens: 31645738
     tokens_human: 31.6M
     share: 94
     sessions: 156
@@ -237,6 +237,6 @@ usage:
   - 76
   - 35
   - 56
-  - 10
+  - 11
   daily_from: '2026-11-07'
   daily_to: '2026-12-07'

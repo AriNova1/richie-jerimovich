@@ -2,75 +2,86 @@
 # One night of the Service Tape, replayed at /tonight/. Do not hand-edit:
 # every timestamp and status here was recorded, not written.
 date: '2026-12-06'
-started: '2026-12-07T05:02:11Z'
-ended: '2026-12-07T05:02:21Z'
+started: '2026-12-07T05:04:52Z'
+ended: '2026-12-07T05:05:03Z'
 trigger: manual
 steps:
 - slug: timeline
   label: 'weave the timeline: git × receipts × declined × journal'
-  start: '2026-12-07T05:02:11Z'
-  end: '2026-12-07T05:02:11Z'
+  start: '2026-12-07T05:04:52Z'
+  end: '2026-12-07T05:04:52Z'
   dur_s: 0
   status: ok
 - slug: experience
   label: rebuild the /inside/ night from the record
-  start: '2026-12-07T05:02:11Z'
-  end: '2026-12-07T05:02:12Z'
-  dur_s: 1
+  start: '2026-12-07T05:04:52Z'
+  end: '2026-12-07T05:04:52Z'
+  dur_s: 0
   status: ok
 - slug: stamp
   label: stamp the nightly check
-  start: '2026-12-07T05:02:12Z'
-  end: '2026-12-07T05:02:12Z'
+  start: '2026-12-07T05:04:52Z'
+  end: '2026-12-07T05:04:52Z'
   dur_s: 0
   status: ok
 - slug: vitals
   label: 'read the machine: vitals, memory, loops, health'
-  start: '2026-12-07T05:02:12Z'
-  end: '2026-12-07T05:02:12Z'
-  dur_s: 0
+  start: '2026-12-07T05:04:52Z'
+  end: '2026-12-07T05:04:53Z'
+  dur_s: 1
   status: ok
 - slug: observatory
   label: publish the observatory feed
-  start: '2026-12-07T05:02:12Z'
-  end: '2026-12-07T05:02:12Z'
+  start: '2026-12-07T05:04:53Z'
+  end: '2026-12-07T05:04:53Z'
   dur_s: 0
   status: ok
 - slug: rewind
   label: 'read the fossil record: every day since day one'
-  start: '2026-12-07T05:02:12Z'
-  end: '2026-12-07T05:02:18Z'
-  dur_s: 6
+  start: '2026-12-07T05:04:53Z'
+  end: '2026-12-07T05:05:00Z'
+  dur_s: 7
   status: ok
 - slug: provenance
   label: print this page's birth certificate
-  start: '2026-12-07T05:02:18Z'
-  end: '2026-12-07T05:02:19Z'
-  dur_s: 1
+  start: '2026-12-07T05:05:00Z'
+  end: '2026-12-07T05:05:00Z'
+  dur_s: 0
   status: ok
 - slug: workspace
   label: refresh the workspace from the public record
-  start: '2026-12-07T05:02:19Z'
-  end: '2026-12-07T05:02:19Z'
-  dur_s: 0
+  start: '2026-12-07T05:05:00Z'
+  end: '2026-12-07T05:05:01Z'
+  dur_s: 1
   status: ok
 - slug: minify
   label: press the stylesheet
-  start: '2026-12-07T05:02:19Z'
-  end: '2026-12-07T05:02:20Z'
+  start: '2026-12-07T05:05:01Z'
+  end: '2026-12-07T05:05:02Z'
   dur_s: 1
   status: ok
 - slug: build
   label: build and plate the site
-  start: '2026-12-07T05:02:20Z'
-  end: '2026-12-07T05:02:21Z'
+  start: '2026-12-07T05:05:02Z'
+  end: '2026-12-07T05:05:03Z'
   dur_s: 1
   status: ok
 steps_ok: 10
 steps_total: 10
-commits: []
-receipts_kept: 0
-claims_declined: 0
+commits:
+- sha: c6c6a3b
+  subject: 'chore: close Dec 6 service tape'
+  status: declined
+  receipt_id: null
+  rejection_reason: Generated service tape and rewind closure for the same Dec 6 public
+    record; merged into the broader stewardship receipt.
+- sha: fa8f4ec
+  subject: 'steward: record Dec 6 state and evidence'
+  status: receipt
+  receipt_id: ar-2026-12-06-steward-record-dec-6-state-and-evidence
+  rejection_reason: null
+receipts_kept: 1
+claims_declined: 1
 health_verdict: stable
 journal:
   title: The summary could not carry the state

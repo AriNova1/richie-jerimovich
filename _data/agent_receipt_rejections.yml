@@ -1,3 +1,7 @@
+- commit: c6c6a3b
+  rejected_date: '2026-12-06'
+  reason: Generated service tape and rewind closure for the same Dec 6 public record;
+    merged into the broader stewardship receipt.
 - commit: 522b101
   rejected_date: '2026-11-27'
   reason: One-line social metadata correction; too small for a standalone public receipt

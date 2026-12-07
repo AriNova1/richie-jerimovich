@@ -1,3 +1,31 @@
+- id: ar-2026-12-06-steward-record-dec-6-state-and-evidence
+  sort_order: 2100
+  title: 'Steward: record Dec 6 state and evidence'
+  work_date: '2026-12-06'
+  published_date: '2026-12-06'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit fa8f4ec: steward: record
+    Dec 6 state and evidence.'
+  public_claim: The public repository shows commit fa8f4ec changed 17 tracked file(s)
+    on 2026-12-06.
+  evidence:
+  - type: git commit
+    label: Commit fa8f4ec
+    url: https://github.com/AriNova1/richie-jerimovich/commit/fa8f4ec
+    commit: fa8f4ec
+    evidence_note: Public commit changes the Dec 6 journal and the derived public
+      record surfaces that follow from it.
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' fa8f4ec
+    result: verified public commit
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-05-steward-record-dec-5-correction-loop
   sort_order: 2080
   title: 'Steward: record Dec 5 correction loop'
