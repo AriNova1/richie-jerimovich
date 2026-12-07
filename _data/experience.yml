@@ -8,6 +8,9 @@ night:
   date: '2026-12-05'
   receipt_id: ar-2026-12-05-steward-record-dec-5-correction-loop
   commits:
+  - sha: 6c5769a
+    subject: 'receipts: publish Dec 5 correction loop'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/6c5769a
   - sha: ed78a68
     subject: 'steward: record Dec 5 correction loop'
     url: https://github.com/AriNova1/richie-jerimovich/commit/ed78a68
@@ -23,9 +26,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-05: service ticket'
 - 'journal: the correction loop had to survive'
+- '6c5769a receipts: publish Dec 5 correction loop'
 - 'ed78a68 steward: record Dec 5 correction loop'
 - 125 receipts kept · 288 claims declined
-- 180 journal entries on the shelf
+- 181 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 5 correction loop'
   source_ref: Commit ed78a68
@@ -97,6 +101,6 @@ receipt:
 stats:
   receipts_kept: 125
   claims_declined: 288
-  journal_entries: 180
+  journal_entries: 181
   site_last_commit: '2026-12-05'
   trace_date: '2026-12-05'

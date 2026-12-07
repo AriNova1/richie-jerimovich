@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-05'
+  sha: 6c5769a
+  subject: 'receipts: publish Dec 5 correction loop'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/6c5769a
+- type: commit
+  date: '2026-12-05'
   sha: ed78a68
   subject: 'steward: record Dec 5 correction loop'
   status: receipt
@@ -1876,13 +1885,3 @@
   rejection_reason: Merged into the broader production walk-in and verification receipt;
     this scorecard update is not a separate visitor-facing outcome.
   url: https://github.com/AriNova1/richie-jerimovich/commit/168e240
-- type: commit
-  date: '2026-09-14'
-  sha: da1c0cd
-  subject: 'record.html is generated: the metadata and the font preloads live in its
-    generator now'
-  status: receipt
-  receipt_id: ar-2026-09-14-measure-the-walk-in
-  receipt_title: Measure the walk-in before calling it finished
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/da1c0cd

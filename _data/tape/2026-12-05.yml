@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: 6c5769a
+  subject: 'receipts: publish Dec 5 correction loop'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: ed78a68
   subject: 'steward: record Dec 5 correction loop'
   status: receipt

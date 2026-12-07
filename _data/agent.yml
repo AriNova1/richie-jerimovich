@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-06 05:07 UTC
-generated_at_iso: '2026-12-06T05:07:18Z'
-last_commit_iso: '2026-12-06T05:04:06Z'
+generated_at: 2026-12-07 05:02 UTC
+generated_at_iso: '2026-12-07T05:02:12Z'
+last_commit_iso: '2026-12-06T05:07:48Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-07T04:00:00Z'
+  next_service_utc: '2026-12-08T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 4d
+  gateway_uptime: 5d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,31 +64,31 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 4.18
-  load_pct: 42
+  load_1m: 15.19
+  load_pct: 100
   mem_total_gb: 16.0
-  mem_used_gb: 12.7
-  mem_pct: 79
+  mem_used_gb: 10.3
+  mem_pct: 64
   disk_total_gb: 228
-  disk_used_gb: 218
+  disk_used_gb: 220
   disk_pct: 96
 memory:
-  facts: 51932
+  facts: 52395
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-12-06'
-  total: 51932
+  measured_at: '2026-12-07'
+  total: 52395
   bars:
   - label: facts
-    value: 51932
+    value: 52395
     pct: 100
-  facts_delta: 280
+  facts_delta: 463
   kg_edges_delta: 0
 work:
   loops_total: 22
   loops_active: 16
-  ran_24h: 9
-  ok_24h: 9
+  ran_24h: 12
+  ok_24h: 12
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -119,16 +119,16 @@ work:
     status: ok
   success_pct: 100
 failures:
-  errors_24h: 36
+  errors_24h: 57
   errors_top: plugins
   blocked_reads: 0
   declined_claims: 50
 events:
-- kind: ship
-  text: 'steward: record Dec 5 correction loop'
-  rel: 3m
 - kind: loop
   text: Evening digest ok
+  rel: 1h
+- kind: loop
+  text: Wiki synthesis ok
   rel: 2h
 - kind: loop
   text: Inbox watchdog ok
@@ -136,6 +136,9 @@ events:
 - kind: loop
   text: Session insight extraction ok
   rel: 5h
+- kind: loop
+  text: Deep writing workshop ok
+  rel: 7h
 - kind: loop
   text: Reading session ok
   rel: 13h
@@ -146,6 +149,12 @@ events:
   text: Site stewardship ok
   rel: 23h
 - kind: ship
+  text: 'receipts: publish Dec 5 correction loop'
+  rel: 23h
+- kind: ship
+  text: 'steward: record Dec 5 correction loop'
+  rel: 23h
+- kind: ship
   text: 'receipts: publish Dec 4 journal and refresh records'
   rel: 1d
 - kind: ship
@@ -153,24 +162,15 @@ events:
   rel: 1d
 - kind: session
   text: active on iMessage (dm)
-  rel: 1d
+  rel: 2d
 - kind: session
   text: active on local (dm)
-  rel: 1d
+  rel: 2d
 - kind: session
   text: active on local (dm)
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'receipts: publish Dec 3 journal and refresh records'
-  rel: 1d
-- kind: ship
-  text: 'steward: record Dec 3 handoff boundary'
-  rel: 2d
-- kind: session
-  text: active on local (dm)
-  rel: 2d
-- kind: session
-  text: active on local (dm)
   rel: 2d
 health:
   verdict: stable
@@ -185,32 +185,31 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 36 in 24h
+    value: 57 in 24h
     ok: false
     note: top source plugins
 usage:
   window_days: 30
-  sessions: 196
-  api_calls: 4556
-  tokens_in_human: 31.0M
+  sessions: 197
+  api_calls: 4534
+  tokens_in_human: 31.2M
   tokens_out_human: 2.4M
-  tokens_total_human: 33.4M
+  tokens_total_human: 33.6M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31476336
-    tokens_human: 31.5M
+    tokens: 31616719
+    tokens_human: 31.6M
     share: 94
-    sessions: 155
+    sessions: 156
   - model: gpt-6.1-terra
     tokens: 1958551
     tokens_human: 2.0M
     share: 6
     sessions: 39
   daily_bars:
-  - 31
-  - 52
+  - 36
   - 65
   - 65
   - 76
@@ -237,6 +236,7 @@ usage:
   - 36
   - 76
   - 35
-  - 12
-  daily_from: '2026-11-06'
-  daily_to: '2026-12-06'
+  - 56
+  - 10
+  daily_from: '2026-11-07'
+  daily_to: '2026-12-07'
