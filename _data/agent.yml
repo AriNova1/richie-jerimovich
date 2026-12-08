@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-08 05:08 UTC
-generated_at_iso: '2026-12-08T05:08:16Z'
-last_commit_iso: '2026-12-08T05:06:41Z'
+generated_at: 2026-12-08 05:11 UTC
+generated_at_iso: '2026-12-08T05:11:40Z'
+last_commit_iso: '2026-12-08T05:08:35Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.54
-  load_pct: 15
+  load_1m: 1.72
+  load_pct: 17
   mem_total_gb: 16.0
-  mem_used_gb: 11.4
-  mem_pct: 71
+  mem_used_gb: 11.8
+  mem_pct: 74
   disk_total_gb: 228
   disk_used_gb: 219
   disk_pct: 96
@@ -87,8 +87,8 @@ memory:
 work:
   loops_total: 22
   loops_active: 16
-  ran_24h: 13
-  ok_24h: 13
+  ran_24h: 12
+  ok_24h: 12
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -122,14 +122,17 @@ failures:
   errors_24h: 20
   errors_top: plugins
   blocked_reads: 0
-  declined_claims: 48
+  declined_claims: 49
 events:
 - kind: ship
+  text: 'receipts: publish Dec 7 journal and close record'
+  rel: 3m
+- kind: ship
   text: 'chore: close Dec 7 service tape'
-  rel: 1m
+  rel: 4m
 - kind: ship
   text: 'steward: record Dec 7 disconfirmers'
-  rel: 2m
+  rel: 6m
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -150,7 +153,7 @@ events:
   rel: 15h
 - kind: loop
   text: Site stewardship ok
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 6 journal and close record'
   rel: 1d
@@ -168,9 +171,6 @@ events:
   rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 5 correction loop'
-  rel: 2d
-- kind: ship
-  text: 'steward: record Dec 5 correction loop'
   rel: 2d
 health:
   verdict: stable
@@ -191,15 +191,15 @@ health:
 usage:
   window_days: 30
   sessions: 199
-  api_calls: 4645
+  api_calls: 4659
   tokens_in_human: 31.5M
   tokens_out_human: 2.5M
-  tokens_total_human: 33.9M
+  tokens_total_human: 34.0M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31982333
+    tokens: 32011430
     tokens_human: 32.0M
     share: 94
     sessions: 158
@@ -237,6 +237,6 @@ usage:
   - 35
   - 56
   - 52
-  - 26
+  - 27
   daily_from: '2026-11-08'
   daily_to: '2026-12-08'

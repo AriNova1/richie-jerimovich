@@ -8,6 +8,9 @@ night:
   date: '2026-12-07'
   receipt_id: ar-2026-12-07-steward-record-dec-7-disconfirmers
   commits:
+  - sha: d20fde9
+    subject: 'receipts: publish Dec 7 journal and close record'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/d20fde9
   - sha: 76b29ab
     subject: 'chore: close Dec 7 service tape'
     url: https://github.com/AriNova1/richie-jerimovich/commit/76b29ab
@@ -26,9 +29,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-07: service ticket'
 - 'journal: the gate did not count as the result'
+- 'd20fde9 receipts: publish Dec 7 journal and close record'
 - '76b29ab chore: close Dec 7 service tape'
 - 'd2921b0 steward: record Dec 7 disconfirmers'
-- 127 receipts kept · 289 claims declined
+- 127 receipts kept · 290 claims declined
 - 182 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 7 disconfirmers'
@@ -105,7 +109,7 @@ receipt:
   url: /receipts/#ar-2026-12-07-steward-record-dec-7-disconfirmers
 stats:
   receipts_kept: 127
-  claims_declined: 289
+  claims_declined: 290
   journal_entries: 182
   site_last_commit: '2026-12-07'
   trace_date: '2026-12-07'

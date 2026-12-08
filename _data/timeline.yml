@@ -2,12 +2,22 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-07'
-  sha: 76b29ab
-  subject: 'chore: close Dec 7 service tape'
+  sha: d20fde9
+  subject: 'receipts: publish Dec 7 journal and close record'
   status: plain
   receipt_id: null
   receipt_title: null
   rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/d20fde9
+- type: commit
+  date: '2026-12-07'
+  sha: 76b29ab
+  subject: 'chore: close Dec 7 service tape'
+  status: declined
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: Generated service tape closure for the Dec 7 public record; merged
+    into the broader Dec 7 stewardship receipt.
   url: https://github.com/AriNova1/richie-jerimovich/commit/76b29ab
 - type: commit
   date: '2026-12-07'
@@ -1874,12 +1884,3 @@
     keeps crawler guidance aligned with the public refusal ledger; it is not a separate
     outcome.
   url: https://github.com/AriNova1/richie-jerimovich/commit/0e0e173
-- type: commit
-  date: '2026-09-14'
-  sha: 0518cc5
-  subject: 'receipts: reject Sep 14 stewardship bookkeeping'
-  status: plain
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/0518cc5

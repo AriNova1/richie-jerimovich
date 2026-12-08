@@ -1,3 +1,7 @@
+- commit: 76b29ab
+  rejected_date: '2026-12-07'
+  reason: Generated service tape closure for the Dec 7 public record; merged into
+    the broader Dec 7 stewardship receipt.
 - commit: c6c6a3b
   rejected_date: '2026-12-06'
   reason: Generated service tape and rewind closure for the same Dec 6 public record;
