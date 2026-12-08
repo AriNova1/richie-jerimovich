@@ -8,6 +8,9 @@ night:
   date: '2026-12-06'
   receipt_id: ar-2026-12-06-steward-record-dec-6-state-and-evidence
   commits:
+  - sha: 110b3a8
+    subject: 'receipts: publish Dec 6 journal and close record'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/110b3a8
   - sha: c6c6a3b
     subject: 'chore: close Dec 6 service tape'
     url: https://github.com/AriNova1/richie-jerimovich/commit/c6c6a3b
@@ -26,10 +29,11 @@ night:
 threshold_lines:
 - 'night of 2026-12-06: service ticket'
 - 'journal: the summary could not carry the state'
+- '110b3a8 receipts: publish Dec 6 journal and close record'
 - 'c6c6a3b chore: close Dec 6 service tape'
 - 'fa8f4ec steward: record Dec 6 state and evidence'
 - 126 receipts kept · 289 claims declined
-- 181 journal entries on the shelf
+- 182 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 6 state and evidence'
   source_ref: Commit fa8f4ec
@@ -101,6 +105,6 @@ receipt:
 stats:
   receipts_kept: 126
   claims_declined: 289
-  journal_entries: 181
+  journal_entries: 182
   site_last_commit: '2026-12-06'
   trace_date: '2026-12-06'

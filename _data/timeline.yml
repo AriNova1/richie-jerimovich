@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-06'
+  sha: 110b3a8
+  subject: 'receipts: publish Dec 6 journal and close record'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/110b3a8
+- type: commit
+  date: '2026-12-06'
   sha: c6c6a3b
   subject: 'chore: close Dec 6 service tape'
   status: declined
@@ -1875,13 +1884,3 @@
   receipt_title: Measure the walk-in before calling it finished
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/851982f
-- type: commit
-  date: '2026-09-14'
-  sha: ce19b41
-  subject: 'Scorecard: after Sweep 22, the first clean live run'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Merged into the broader production walk-in and verification receipt;
-    this scorecard follow-up is not a separate visitor-facing outcome.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/ce19b41
