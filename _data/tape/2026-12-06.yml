@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: 110b3a8
+  subject: 'receipts: publish Dec 6 journal and close record'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: c6c6a3b
   subject: 'chore: close Dec 6 service tape'
   status: declined
