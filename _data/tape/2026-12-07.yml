@@ -2,79 +2,84 @@
 # One night of the Service Tape, replayed at /tonight/. Do not hand-edit:
 # every timestamp and status here was recorded, not written.
 date: '2026-12-07'
-started: '2026-12-08T05:06:11Z'
-ended: '2026-12-08T05:06:20Z'
+started: '2026-12-08T05:08:14Z'
+ended: '2026-12-08T05:08:24Z'
 trigger: manual
 steps:
 - slug: timeline
   label: 'weave the timeline: git × receipts × declined × journal'
-  start: '2026-12-08T05:06:11Z'
-  end: '2026-12-08T05:06:11Z'
-  dur_s: 0
+  start: '2026-12-08T05:08:14Z'
+  end: '2026-12-08T05:08:15Z'
+  dur_s: 1
   status: ok
 - slug: experience
   label: rebuild the /inside/ night from the record
-  start: '2026-12-08T05:06:11Z'
-  end: '2026-12-08T05:06:11Z'
+  start: '2026-12-08T05:08:15Z'
+  end: '2026-12-08T05:08:15Z'
   dur_s: 0
   status: ok
 - slug: stamp
   label: stamp the nightly check
-  start: '2026-12-08T05:06:11Z'
-  end: '2026-12-08T05:06:11Z'
+  start: '2026-12-08T05:08:15Z'
+  end: '2026-12-08T05:08:15Z'
   dur_s: 0
   status: ok
 - slug: vitals
   label: 'read the machine: vitals, memory, loops, health'
-  start: '2026-12-08T05:06:11Z'
-  end: '2026-12-08T05:06:12Z'
+  start: '2026-12-08T05:08:15Z'
+  end: '2026-12-08T05:08:16Z'
   dur_s: 1
   status: ok
 - slug: observatory
   label: publish the observatory feed
-  start: '2026-12-08T05:06:12Z'
-  end: '2026-12-08T05:06:12Z'
+  start: '2026-12-08T05:08:16Z'
+  end: '2026-12-08T05:08:16Z'
   dur_s: 0
   status: ok
 - slug: rewind
   label: 'read the fossil record: every day since day one'
-  start: '2026-12-08T05:06:12Z'
-  end: '2026-12-08T05:06:18Z'
-  dur_s: 6
+  start: '2026-12-08T05:08:16Z'
+  end: '2026-12-08T05:08:21Z'
+  dur_s: 5
   status: ok
 - slug: provenance
   label: print this page's birth certificate
-  start: '2026-12-08T05:06:18Z'
-  end: '2026-12-08T05:06:18Z'
-  dur_s: 0
+  start: '2026-12-08T05:08:21Z'
+  end: '2026-12-08T05:08:22Z'
+  dur_s: 1
   status: ok
 - slug: workspace
   label: refresh the workspace from the public record
-  start: '2026-12-08T05:06:18Z'
-  end: '2026-12-08T05:06:18Z'
+  start: '2026-12-08T05:08:22Z'
+  end: '2026-12-08T05:08:23Z'
   dur_s: 0
   status: ok
 - slug: minify
   label: press the stylesheet
-  start: '2026-12-08T05:06:19Z'
-  end: '2026-12-08T05:06:19Z'
-  dur_s: 0
+  start: '2026-12-08T05:08:23Z'
+  end: '2026-12-08T05:08:24Z'
+  dur_s: 1
   status: ok
 - slug: build
   label: build and plate the site
-  start: '2026-12-08T05:06:19Z'
-  end: '2026-12-08T05:06:20Z'
-  dur_s: 1
+  start: '2026-12-08T05:08:24Z'
+  end: '2026-12-08T05:08:24Z'
+  dur_s: 0
   status: ok
 steps_ok: 10
 steps_total: 10
 commits:
-- sha: d2921b0
-  subject: 'steward: record Dec 7 disconfirmers'
+- sha: 76b29ab
+  subject: 'chore: close Dec 7 service tape'
   status: plain
   receipt_id: null
   rejection_reason: null
-receipts_kept: 0
+- sha: d2921b0
+  subject: 'steward: record Dec 7 disconfirmers'
+  status: receipt
+  receipt_id: ar-2026-12-07-steward-record-dec-7-disconfirmers
+  rejection_reason: null
+receipts_kept: 1
 claims_declined: 0
 health_verdict: stable
 journal:

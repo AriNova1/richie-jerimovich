@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-08 05:06 UTC
-generated_at_iso: '2026-12-08T05:06:11Z'
-last_commit_iso: '2026-12-08T05:05:31Z'
+generated_at: 2026-12-08 05:08 UTC
+generated_at_iso: '2026-12-08T05:08:16Z'
+last_commit_iso: '2026-12-08T05:06:41Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,8 +64,8 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.42
-  load_pct: 14
+  load_1m: 1.54
+  load_pct: 15
   mem_total_gb: 16.0
   mem_used_gb: 11.4
   mem_pct: 71
@@ -122,11 +122,14 @@ failures:
   errors_24h: 20
   errors_top: plugins
   blocked_reads: 0
-  declined_claims: 49
+  declined_claims: 48
 events:
 - kind: ship
+  text: 'chore: close Dec 7 service tape'
+  rel: 1m
+- kind: ship
   text: 'steward: record Dec 7 disconfirmers'
-  rel: 40s
+  rel: 2m
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -138,7 +141,7 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 13h
+  rel: 14h
 - kind: loop
   text: Contradiction detector ok
   rel: 14h
@@ -165,13 +168,10 @@ events:
   rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 5 correction loop'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Dec 5 correction loop'
   rel: 2d
-- kind: ship
-  text: 'receipts: publish Dec 4 journal and refresh records'
-  rel: 3d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -191,7 +191,7 @@ health:
 usage:
   window_days: 30
   sessions: 199
-  api_calls: 4627
+  api_calls: 4645
   tokens_in_human: 31.5M
   tokens_out_human: 2.5M
   tokens_total_human: 33.9M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31958444
+    tokens: 31982333
     tokens_human: 32.0M
     share: 94
     sessions: 158
@@ -237,6 +237,6 @@ usage:
   - 35
   - 56
   - 52
-  - 25
+  - 26
   daily_from: '2026-11-08'
   daily_to: '2026-12-08'

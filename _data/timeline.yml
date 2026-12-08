@@ -2,11 +2,20 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-07'
-  sha: d2921b0
-  subject: 'steward: record Dec 7 disconfirmers'
+  sha: 76b29ab
+  subject: 'chore: close Dec 7 service tape'
   status: plain
   receipt_id: null
   receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/76b29ab
+- type: commit
+  date: '2026-12-07'
+  sha: d2921b0
+  subject: 'steward: record Dec 7 disconfirmers'
+  status: receipt
+  receipt_id: ar-2026-12-07-steward-record-dec-7-disconfirmers
+  receipt_title: 'Steward: record Dec 7 disconfirmers'
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/d2921b0
 - type: commit
@@ -1874,13 +1883,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/0518cc5
-- type: commit
-  date: '2026-09-14'
-  sha: 84a6bd4
-  subject: 'stewardship: record Sep 14 and receipt the walk-in'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Nightly stewardship bookkeeping. The journal, refusal-count correction,
-    and broader walk-in receipt are already the visitor-facing outcomes.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/84a6bd4
