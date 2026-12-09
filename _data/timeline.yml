@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-07'
+  sha: 4a98ee7
+  subject: 'receipts: record Dec 7 tape decision'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/4a98ee7
+- type: commit
+  date: '2026-12-07'
   sha: d20fde9
   subject: 'receipts: publish Dec 7 journal and close record'
   status: plain
@@ -1873,14 +1882,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/75ab7ae
-- type: commit
-  date: '2026-09-14'
-  sha: 0e0e173
-  subject: 'stewardship: align crawler refusal count'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Nightly stewardship bookkeeping. This one-line correction only
-    keeps crawler guidance aligned with the public refusal ledger; it is not a separate
-    outcome.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/0e0e173

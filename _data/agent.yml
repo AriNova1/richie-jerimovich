@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-08 05:11 UTC
-generated_at_iso: '2026-12-08T05:11:40Z'
-last_commit_iso: '2026-12-08T05:08:35Z'
+generated_at: 2026-12-09 05:02 UTC
+generated_at_iso: '2026-12-09T05:02:07Z'
+last_commit_iso: '2026-12-08T05:12:02Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-09T04:00:00Z'
+  next_service_utc: '2026-12-10T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 6d
+  gateway_uptime: 7d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,31 +64,31 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.72
+  load_1m: 1.73
   load_pct: 17
   mem_total_gb: 16.0
-  mem_used_gb: 11.8
-  mem_pct: 74
+  mem_used_gb: 10.2
+  mem_pct: 64
   disk_total_gb: 228
-  disk_used_gb: 219
-  disk_pct: 96
+  disk_used_gb: 221
+  disk_pct: 97
 memory:
-  facts: 52879
+  facts: 53189
   kg_edges: 0
   store: Hindsight
-  measured_at: '2026-12-08'
-  total: 52879
+  measured_at: '2026-12-09'
+  total: 53189
   bars:
   - label: facts
-    value: 52879
+    value: 53189
     pct: 100
-  facts_delta: 484
+  facts_delta: 310
   kg_edges_delta: 0
 work:
   loops_total: 22
   loops_active: 16
-  ran_24h: 12
-  ok_24h: 12
+  ran_24h: 9
+  ok_24h: 9
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -119,23 +119,14 @@ work:
     status: ok
   success_pct: 100
 failures:
-  errors_24h: 20
+  errors_24h: 17
   errors_top: plugins
   blocked_reads: 0
-  declined_claims: 49
+  declined_claims: 48
 events:
-- kind: ship
-  text: 'receipts: publish Dec 7 journal and close record'
-  rel: 3m
-- kind: ship
-  text: 'chore: close Dec 7 service tape'
-  rel: 4m
-- kind: ship
-  text: 'steward: record Dec 7 disconfirmers'
-  rel: 6m
 - kind: loop
   text: Evening digest ok
-  rel: 2h
+  rel: 1h
 - kind: loop
   text: Inbox watchdog ok
   rel: 5h
@@ -144,15 +135,27 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 14h
-- kind: loop
-  text: Contradiction detector ok
-  rel: 14h
+  rel: 13h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
 - kind: loop
   text: Site stewardship ok
+  rel: 23h
+- kind: ship
+  text: 'receipts: record Dec 7 tape decision'
+  rel: 23h
+- kind: ship
+  text: 'receipts: publish Dec 7 journal and close record'
+  rel: 23h
+- kind: ship
+  text: 'chore: close Dec 7 service tape'
+  rel: 23h
+- kind: ship
+  text: 'steward: record Dec 7 disconfirmers'
+  rel: 23h
+- kind: loop
+  text: Contradiction detector ok
   rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 6 journal and close record'
@@ -165,12 +168,9 @@ events:
   rel: 1d
 - kind: loop
   text: Wiki synthesis ok
-  rel: 1d
+  rel: 2d
 - kind: loop
   text: Deep writing workshop ok
-  rel: 1d
-- kind: ship
-  text: 'receipts: publish Dec 5 correction loop'
   rel: 2d
 health:
   verdict: stable
@@ -185,32 +185,31 @@ health:
     ok: true
     note: messaging surfaces connected
   - label: Error rate
-    value: 20 in 24h
+    value: 17 in 24h
     ok: true
     note: top source plugins
 usage:
   window_days: 30
-  sessions: 199
-  api_calls: 4659
-  tokens_in_human: 31.5M
-  tokens_out_human: 2.5M
-  tokens_total_human: 34.0M
+  sessions: 195
+  api_calls: 4586
+  tokens_in_human: 30.8M
+  tokens_out_human: 2.4M
+  tokens_total_human: 33.3M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 32011430
-    tokens_human: 32.0M
+    tokens: 31398860
+    tokens_human: 31.4M
     share: 94
-    sessions: 158
+    sessions: 155
   - model: gpt-6.1-terra
-    tokens: 1958551
-    tokens_human: 2.0M
+    tokens: 1864674
+    tokens_human: 1.9M
     share: 6
-    sessions: 39
+    sessions: 38
   daily_bars:
-  - 48
-  - 65
+  - 52
   - 76
   - 65
   - 26
@@ -237,6 +236,7 @@ usage:
   - 35
   - 56
   - 52
-  - 27
-  daily_from: '2026-11-08'
-  daily_to: '2026-12-08'
+  - 49
+  - 9
+  daily_from: '2026-11-09'
+  daily_to: '2026-12-09'
