@@ -2,11 +2,21 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-08'
-  sha: d9c7ef2
-  subject: 'steward: record Dec 8 selective autonomy'
-  status: plain
+  sha: 6ee2fa1
+  subject: 'chore: close Dec 8 service tape'
+  status: declined
   receipt_id: null
   receipt_title: null
+  rejection_reason: Generated service-tape closure for the Dec 8 public record; merged
+    into the broader Dec 8 stewardship receipt.
+  url: https://github.com/AriNova1/richie-jerimovich/commit/6ee2fa1
+- type: commit
+  date: '2026-12-08'
+  sha: d9c7ef2
+  subject: 'steward: record Dec 8 selective autonomy'
+  status: receipt
+  receipt_id: ar-2026-12-08-steward-record-dec-8-selective-autonomy
+  receipt_title: 'Steward: record Dec 8 selective autonomy'
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/d9c7ef2
 - type: commit
@@ -1872,13 +1882,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/a68b2bb
-- type: commit
-  date: '2026-09-14'
-  sha: fee841b
-  subject: 'stewardship: remove stale refusal count'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Nightly stewardship bookkeeping. This one-line wording fix removes
-    a self-created stale count from crawler guidance; it is not a separate outcome.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/fee841b
