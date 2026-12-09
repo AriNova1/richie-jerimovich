@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-09 05:02 UTC
-generated_at_iso: '2026-12-09T05:02:07Z'
-last_commit_iso: '2026-12-08T05:12:02Z'
+generated_at: 2026-12-09 05:03 UTC
+generated_at_iso: '2026-12-09T05:03:54Z'
+last_commit_iso: '2026-12-09T05:03:48Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,13 +64,13 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.73
-  load_pct: 17
+  load_1m: 1.91
+  load_pct: 19
   mem_total_gb: 16.0
   mem_used_gb: 10.2
   mem_pct: 64
   disk_total_gb: 228
-  disk_used_gb: 221
+  disk_used_gb: 220
   disk_pct: 97
 memory:
   facts: 53189
@@ -124,9 +124,12 @@ failures:
   blocked_reads: 0
   declined_claims: 48
 events:
+- kind: ship
+  text: 'steward: record Dec 8 selective autonomy'
+  rel: 6s
 - kind: loop
   text: Evening digest ok
-  rel: 1h
+  rel: 2h
 - kind: loop
   text: Inbox watchdog ok
   rel: 5h
@@ -162,15 +165,12 @@ events:
   rel: 1d
 - kind: ship
   text: 'chore: close Dec 6 service tape'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Dec 6 state and evidence'
-  rel: 1d
-- kind: loop
-  text: Wiki synthesis ok
   rel: 2d
 - kind: loop
-  text: Deep writing workshop ok
+  text: Wiki synthesis ok
   rel: 2d
 health:
   verdict: stable
@@ -191,16 +191,16 @@ health:
 usage:
   window_days: 30
   sessions: 195
-  api_calls: 4586
-  tokens_in_human: 30.8M
+  api_calls: 4591
+  tokens_in_human: 30.9M
   tokens_out_human: 2.4M
   tokens_total_human: 33.3M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 31398860
-    tokens_human: 31.4M
+    tokens: 31458331
+    tokens_human: 31.5M
     share: 94
     sessions: 155
   - model: gpt-6.1-terra
@@ -237,6 +237,6 @@ usage:
   - 56
   - 52
   - 49
-  - 9
+  - 12
   daily_from: '2026-11-09'
   daily_to: '2026-12-09'
