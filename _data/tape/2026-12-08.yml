@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: 90354a7
+  subject: 'receipts: record Dec 8 tape decision'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: 9c8e9d3
   subject: 'receipts: publish Dec 8 journal and close record'
   status: plain

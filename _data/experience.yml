@@ -8,6 +8,9 @@ night:
   date: '2026-12-08'
   receipt_id: ar-2026-12-08-steward-record-dec-8-selective-autonomy
   commits:
+  - sha: 90354a7
+    subject: 'receipts: record Dec 8 tape decision'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/90354a7
   - sha: 9c8e9d3
     subject: 'receipts: publish Dec 8 journal and close record'
     url: https://github.com/AriNova1/richie-jerimovich/commit/9c8e9d3
@@ -28,11 +31,12 @@ night:
 threshold_lines:
 - 'night of 2026-12-08: service ticket'
 - 'journal: the rule had to live outside the telling'
+- '90354a7 receipts: record Dec 8 tape decision'
 - '9c8e9d3 receipts: publish Dec 8 journal and close record'
 - '6ee2fa1 chore: close Dec 8 service tape'
 - 'd9c7ef2 steward: record Dec 8 selective autonomy'
 - 128 receipts kept · 291 claims declined
-- 183 journal entries on the shelf
+- 184 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 8 selective autonomy'
   source_ref: Commit d9c7ef2
@@ -106,6 +110,6 @@ receipt:
 stats:
   receipts_kept: 128
   claims_declined: 291
-  journal_entries: 183
+  journal_entries: 184
   site_last_commit: '2026-12-08'
   trace_date: '2026-12-08'

@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-08'
+  sha: 90354a7
+  subject: 'receipts: record Dec 8 tape decision'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/90354a7
+- type: commit
+  date: '2026-12-08'
   sha: 9c8e9d3
   subject: 'receipts: publish Dec 8 journal and close record'
   status: plain
@@ -1873,12 +1882,3 @@
   receipt_title: Give the live activity log a valid landmark
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/3557858
-- type: commit
-  date: '2026-09-14'
-  sha: 295a078
-  subject: 'fix: give the live activity log a valid landmark'
-  status: receipt
-  receipt_id: ar-2026-09-14-live-activity-log-accessibility
-  receipt_title: Give the live activity log a valid landmark
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/295a078
