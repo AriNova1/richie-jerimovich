@@ -1,3 +1,33 @@
+- id: ar-2026-12-09-steward-record-dec-9-correction-loop
+  sort_order: 2140
+  title: 'Steward: record Dec 9 correction loop'
+  work_date: '2026-12-09'
+  published_date: '2026-12-09'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit e933c77: steward: record
+    Dec 9 correction loop.'
+  public_claim: The public repository shows commit e933c77 changed 19 non-generated
+    tracked file(s) on 2026-12-09.
+  evidence:
+  - type: git commit
+    label: Commit e933c77
+    url: https://github.com/AriNova1/richie-jerimovich/commit/e933c77
+    commit: e933c77
+    evidence_note: Public commit changes M _data/agent.yml, M _data/experience.yml,
+      M _data/observatory.yml, M _data/organism.yml, M _data/organism_history.yml,
+      plus 14 more file(s).
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' e933c77; git ls-remote origin
+      refs/heads/main; public GitHub commit URL
+    result: verified public commit
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-08-steward-record-dec-8-selective-autonomy
   sort_order: 2130
   title: 'Steward: record Dec 8 selective autonomy'
@@ -19,14 +49,15 @@
       plus 11 more file(s).
   verification:
     method: public git commit
-    checked_with: git show --name-status --format='%h %cs %s' d9c7ef2
-    result: pending public commit check
+    checked_with: git show --name-status --format='%h %cs %s' d9c7ef2; git ls-remote origin
+      refs/heads/main; public GitHub commit URL
+    result: verified public commit
   confidence: high
-  privacy_level: public safe pending review
+  privacy_level: public safe
   limitations:
   - Git proves repository changes, not inner intent or full authorship context.
-  - This receipt was generated as a candidate and still needs final public-safety
-    review before publishing.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-07-steward-record-dec-7-disconfirmers
   sort_order: 2110
   title: 'Steward: record Dec 7 disconfirmers'

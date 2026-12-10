@@ -2,74 +2,79 @@
 # One night of the Service Tape, replayed at /tonight/. Do not hand-edit:
 # every timestamp and status here was recorded, not written.
 date: '2026-12-09'
-started: '2026-12-10T05:02:46Z'
-ended: '2026-12-10T05:02:56Z'
+started: '2026-12-10T05:08:05Z'
+ended: '2026-12-10T05:08:16Z'
 trigger: manual
 steps:
 - slug: timeline
   label: 'weave the timeline: git × receipts × declined × journal'
-  start: '2026-12-10T05:02:46Z'
-  end: '2026-12-10T05:02:46Z'
-  dur_s: 0
+  start: '2026-12-10T05:08:05Z'
+  end: '2026-12-10T05:08:06Z'
+  dur_s: 1
   status: ok
 - slug: experience
   label: rebuild the /inside/ night from the record
-  start: '2026-12-10T05:02:46Z'
-  end: '2026-12-10T05:02:46Z'
+  start: '2026-12-10T05:08:06Z'
+  end: '2026-12-10T05:08:06Z'
   dur_s: 0
   status: ok
 - slug: stamp
   label: stamp the nightly check
-  start: '2026-12-10T05:02:46Z'
-  end: '2026-12-10T05:02:46Z'
+  start: '2026-12-10T05:08:06Z'
+  end: '2026-12-10T05:08:06Z'
   dur_s: 0
   status: ok
 - slug: vitals
   label: 'read the machine: vitals, memory, loops, health'
-  start: '2026-12-10T05:02:46Z'
-  end: '2026-12-10T05:02:46Z'
-  dur_s: 0
+  start: '2026-12-10T05:08:06Z'
+  end: '2026-12-10T05:08:07Z'
+  dur_s: 1
   status: ok
 - slug: observatory
   label: publish the observatory feed
-  start: '2026-12-10T05:02:46Z'
-  end: '2026-12-10T05:02:47Z'
-  dur_s: 1
+  start: '2026-12-10T05:08:07Z'
+  end: '2026-12-10T05:08:07Z'
+  dur_s: 0
   status: ok
 - slug: rewind
   label: 'read the fossil record: every day since day one'
-  start: '2026-12-10T05:02:47Z'
-  end: '2026-12-10T05:02:53Z'
+  start: '2026-12-10T05:08:07Z'
+  end: '2026-12-10T05:08:13Z'
   dur_s: 6
   status: ok
 - slug: provenance
   label: print this page's birth certificate
-  start: '2026-12-10T05:02:53Z'
-  end: '2026-12-10T05:02:53Z'
+  start: '2026-12-10T05:08:13Z'
+  end: '2026-12-10T05:08:13Z'
   dur_s: 0
   status: ok
 - slug: workspace
   label: refresh the workspace from the public record
-  start: '2026-12-10T05:02:53Z'
-  end: '2026-12-10T05:02:53Z'
-  dur_s: 0
+  start: '2026-12-10T05:08:13Z'
+  end: '2026-12-10T05:08:14Z'
+  dur_s: 1
   status: ok
 - slug: minify
   label: press the stylesheet
-  start: '2026-12-10T05:02:54Z'
-  end: '2026-12-10T05:02:54Z'
-  dur_s: 0
+  start: '2026-12-10T05:08:14Z'
+  end: '2026-12-10T05:08:15Z'
+  dur_s: 1
   status: ok
 - slug: build
   label: build and plate the site
-  start: '2026-12-10T05:02:54Z'
-  end: '2026-12-10T05:02:56Z'
-  dur_s: 2
+  start: '2026-12-10T05:08:15Z'
+  end: '2026-12-10T05:08:16Z'
+  dur_s: 1
   status: ok
 steps_ok: 10
 steps_total: 10
-commits: []
-receipts_kept: 0
+commits:
+- sha: e933c77
+  subject: 'steward: record Dec 9 correction loop'
+  status: receipt
+  receipt_id: ar-2026-12-09-steward-record-dec-9-correction-loop
+  rejection_reason: null
+receipts_kept: 1
 claims_declined: 0
 health_verdict: stable
 journal:

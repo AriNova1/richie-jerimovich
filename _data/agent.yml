@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-10 05:02 UTC
-generated_at_iso: '2026-12-10T05:02:46Z'
-last_commit_iso: '2026-12-09T05:05:55Z'
+generated_at: 2026-12-10 05:08 UTC
+generated_at_iso: '2026-12-10T05:08:06Z'
+last_commit_iso: '2026-12-10T05:07:34Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 2.94
-  load_pct: 29
+  load_1m: 2.33
+  load_pct: 23
   mem_total_gb: 16.0
-  mem_used_gb: 10.0
-  mem_pct: 62
+  mem_used_gb: 9.8
+  mem_pct: 61
   disk_total_gb: 228
   disk_used_gb: 219
   disk_pct: 96
@@ -124,6 +124,9 @@ failures:
   blocked_reads: 0
   declined_claims: 48
 events:
+- kind: ship
+  text: 'steward: record Dec 9 correction loop'
+  rel: 32s
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -144,16 +147,16 @@ events:
   rel: 23h
 - kind: ship
   text: 'receipts: record Dec 8 tape decision'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 8 journal and close record'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'chore: close Dec 8 service tape'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'steward: record Dec 8 selective autonomy'
-  rel: 23h
+  rel: 1d
 - kind: ship
   text: 'receipts: record Dec 7 tape decision'
   rel: 1d
@@ -162,15 +165,12 @@ events:
   rel: 1d
 - kind: ship
   text: 'chore: close Dec 7 service tape'
-  rel: 1d
-- kind: ship
-  text: 'steward: record Dec 7 disconfirmers'
-  rel: 1d
-- kind: loop
-  text: Contradiction detector ok
   rel: 2d
 - kind: ship
-  text: 'receipts: publish Dec 6 journal and close record'
+  text: 'steward: record Dec 7 disconfirmers'
+  rel: 2d
+- kind: loop
+  text: Contradiction detector ok
   rel: 2d
 health:
   verdict: stable
@@ -191,16 +191,16 @@ health:
 usage:
   window_days: 30
   sessions: 191
-  api_calls: 4501
-  tokens_in_human: 29.8M
+  api_calls: 4526
+  tokens_in_human: 29.9M
   tokens_out_human: 2.4M
   tokens_total_human: 32.2M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 30421291
-    tokens_human: 30.4M
+    tokens: 30466669
+    tokens_human: 30.5M
     share: 94
     sessions: 152
   - model: gpt-6.1-terra
@@ -237,6 +237,6 @@ usage:
   - 52
   - 49
   - 37
-  - 10
+  - 12
   daily_from: '2026-11-10'
   daily_to: '2026-12-10'
