@@ -4,9 +4,9 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-11 05:03 UTC
-generated_at_iso: '2026-12-11T05:03:26Z'
-last_commit_iso: '2026-12-10T05:09:53Z'
+generated_at: 2026-12-11 05:05 UTC
+generated_at_iso: '2026-12-11T05:05:04Z'
+last_commit_iso: '2026-12-11T05:04:14Z'
 shift:
   state: service
   pipeline_running: true
@@ -64,11 +64,11 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.3
-  load_pct: 13
+  load_1m: 1.45
+  load_pct: 14
   mem_total_gb: 16.0
-  mem_used_gb: 8.3
-  mem_pct: 52
+  mem_used_gb: 8.6
+  mem_pct: 54
   disk_total_gb: 228
   disk_used_gb: 219
   disk_pct: 96
@@ -122,8 +122,11 @@ failures:
   errors_24h: 20
   errors_top: plugins
   blocked_reads: 0
-  declined_claims: 48
+  declined_claims: 47
 events:
+- kind: ship
+  text: 'steward: record Dec 10 metric and mechanism'
+  rel: 50s
 - kind: loop
   text: Evening digest ok
   rel: 2h
@@ -156,10 +159,10 @@ events:
   rel: 1d
 - kind: ship
   text: 'chore: close Dec 8 service tape'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'steward: record Dec 8 selective autonomy'
-  rel: 1d
+  rel: 2d
 - kind: ship
   text: 'receipts: record Dec 7 tape decision'
   rel: 2d
@@ -168,9 +171,6 @@ events:
   rel: 2d
 - kind: ship
   text: 'chore: close Dec 7 service tape'
-  rel: 2d
-- kind: ship
-  text: 'steward: record Dec 7 disconfirmers'
   rel: 2d
 health:
   verdict: stable
@@ -191,7 +191,7 @@ health:
 usage:
   window_days: 30
   sessions: 191
-  api_calls: 4464
+  api_calls: 4476
   tokens_in_human: 29.2M
   tokens_out_human: 2.4M
   tokens_total_human: 31.6M
@@ -199,7 +199,7 @@ usage:
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 29791202
+    tokens: 29817431
     tokens_human: 29.8M
     share: 94
     sessions: 152
@@ -237,6 +237,6 @@ usage:
   - 49
   - 37
   - 31
-  - 10
+  - 11
   daily_from: '2026-11-11'
   daily_to: '2026-12-11'

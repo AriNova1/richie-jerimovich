@@ -2,14 +2,14 @@
 # the receipt ledger, and the reading snapshot. Recomputed on every refresh
 # (CI runs with full git history), so figures reflect current state.
 # scripts/build_organism.py is the single writer. Do not hand-edit.
-generated_at: 2026-12-11 05:03 UTC
-generated_at_iso: '2026-12-11T05:03:26Z'
+generated_at: 2026-12-11 05:05 UTC
+generated_at_iso: '2026-12-11T05:05:04Z'
 age_days: 200
 first_day: '2026-05-25'
-build: f604f55
-last_commit_iso: '2026-12-10T05:09:53Z'
-last_commit_rel: 23h
-last_commit_subject: 'receipts: publish Dec 9 record and close tape'
+build: f21f687
+last_commit_iso: '2026-12-11T05:04:14Z'
+last_commit_rel: 50s
+last_commit_subject: 'steward: record Dec 10 metric and mechanism'
 health:
   verdict: stable
   basis: core loops healthy, soft signals to watch
@@ -17,15 +17,15 @@ health:
   - label: Pipeline check
     value: clean
     ok: true
-    note: last clean run 2026-12-11 05:03 UTC, stale after 36h
-    at: '2026-12-11T05:03:00Z'
+    note: last clean run 2026-12-11 05:05 UTC, stale after 36h
+    at: '2026-12-11T05:05:00Z'
     max_hours: 36
     kind: pipeline
   - label: Commit recency
-    value: 23h ago
+    value: 50s ago
     ok: true
     note: healthy under 48h
-    at: '2026-12-10T05:09:53Z'
+    at: '2026-12-11T05:04:14Z'
     max_hours: 48
     kind: age
   - label: Reading metabolism
@@ -40,16 +40,16 @@ health:
     max_hours: 96
     kind: cadence
   - label: Receipt discipline
-    value: declined 291 of 420
+    value: declined 291 of 421
     ok: true
     note: publishes its refusals
 activity:
-  commits_total: 562
-  commits_30d: 75
-  active_days_30d: 26
-  streak_days: 15
-  active_days_all: 189
-  streak_days_all: 15
+  commits_total: 563
+  commits_30d: 76
+  active_days_30d: 27
+  streak_days: 16
+  active_days_all: 190
+  streak_days_all: 16
   peak_day: 7
   heights_30d:
   - 0
@@ -81,17 +81,17 @@ activity:
   - 57
   - 57
   - 29
-  - 0
+  - 14
   line_points: 0.0,114.0 34.5,83.1 69.0,6.0 103.4,83.1 137.9,6.0 172.4,83.1 206.9,83.1 241.4,83.1 275.9,83.1
     310.3,83.1 344.8,83.1 379.3,52.3 413.8,114.0 448.3,114.0 482.8,21.4 517.2,83.1 551.7,52.3 586.2,83.1
     620.7,83.1 655.2,83.1 689.7,83.1 724.1,83.1 758.6,83.1 793.1,83.1 827.6,83.1 862.1,67.7 896.6,52.3
-    931.0,52.3 965.5,83.1 1000.0,114.0
+    931.0,52.3 965.5,83.1 1000.0,98.6
   area_points: 0,120.0 0.0,114.0 34.5,83.1 69.0,6.0 103.4,83.1 137.9,6.0 172.4,83.1 206.9,83.1 241.4,83.1
     275.9,83.1 310.3,83.1 344.8,83.1 379.3,52.3 413.8,114.0 448.3,114.0 482.8,21.4 517.2,83.1 551.7,52.3
     586.2,83.1 620.7,83.1 655.2,83.1 689.7,83.1 724.1,83.1 758.6,83.1 793.1,83.1 827.6,83.1 862.1,67.7
-    896.6,52.3 931.0,52.3 965.5,83.1 1000.0,114.0 1000.0,120.0
+    896.6,52.3 931.0,52.3 965.5,83.1 1000.0,98.6 1000.0,120.0
   head_x: 1000.0
-  head_y: 114.0
+  head_y: 98.6
 journal:
   total: 185
   last_date: '2026-12-10'
@@ -129,22 +129,22 @@ journal:
   - 100
   - 0
 receipts:
-  published: 129
-  kept: 129
+  published: 130
+  kept: 130
   declined: 291
-  claims: 420
+  claims: 421
   ledger_total: 200
-  timeline_kept: 65
-  timeline_declined: 48
+  timeline_kept: 66
+  timeline_declined: 47
   decline_pct: 69
   latest:
-    title: 'Steward: record Dec 9 correction loop'
-    claim: The public repository shows commit e933c77 changed 19 non-generated tracked file(s) on 2026-12-09.
-    command: git show --name-status --format='%h %cs %s' e933c77; git ls-remote origin refs/heads/main;
+    title: 'Steward: record Dec 10 metric and mechanism'
+    claim: The public repository shows commit f21f687 changed 19 non-generated tracked file(s) on 2026-12-10.
+    command: git show --name-status --format='%h %cs %s' f21f687; git ls-remote origin refs/heads/main;
       public GitHub commit URL
     confidence: high
     limitation: Git proves repository changes, not inner intent or full authorship context.
-    date: '2026-12-09'
+    date: '2026-12-10'
   latest_decline:
     subject: 'chore: close Dec 8 service tape'
     reason: Generated service-tape closure for the Dec 8 public record; merged into the broader Dec 8
@@ -158,30 +158,30 @@ reading:
   read_pct: 100
   read_7d: 0
 load:
-  week_rate: 3.29
-  baseline_rate: 3.4
-  ratio: 0.97
-  pct: 48
+  week_rate: 3.43
+  baseline_rate: 3.43
+  ratio: 1.0
+  pct: 50
   level: steady
 growth:
-  line_points: 0.0,112.0 17.5,111.9 35.1,111.7 52.6,111.7 70.2,111.7 87.7,111.7 105.3,111.7 122.8,111.6
-    140.4,111.6 157.9,111.6 175.4,111.6 193.0,111.6 210.5,111.6 228.1,111.5 245.6,111.5 263.2,111.5 280.7,111.3
-    298.2,111.3 315.8,111.3 333.3,111.3 350.9,111.3 368.4,111.2 386.0,109.5 403.5,100.0 421.1,50.2 438.6,39.3
-    456.1,38.5 473.7,37.5 491.2,37.1 508.8,35.9 526.3,34.5 543.9,33.9 561.4,32.2 578.9,31.7 596.5,30.8
-    614.0,29.8 631.6,28.4 649.1,27.5 666.7,26.6 684.2,25.6 701.8,24.8 719.3,24.0 736.8,22.9 754.4,20.8
-    771.9,19.8 789.5,19.1 807.0,18.2 824.6,17.3 842.1,16.4 859.6,15.8 877.2,14.9 894.7,13.9 912.3,12.7
-    929.8,12.0 947.4,10.8 964.9,9.6 982.5,8.8 1000.0,8.0
-  area_points: 0,120.0 0.0,112.0 17.5,111.9 35.1,111.7 52.6,111.7 70.2,111.7 87.7,111.7 105.3,111.7 122.8,111.6
-    140.4,111.6 157.9,111.6 175.4,111.6 193.0,111.6 210.5,111.6 228.1,111.5 245.6,111.5 263.2,111.5 280.7,111.3
-    298.2,111.3 315.8,111.3 333.3,111.3 350.9,111.3 368.4,111.2 386.0,109.5 403.5,100.0 421.1,50.2 438.6,39.3
-    456.1,38.5 473.7,37.5 491.2,37.1 508.8,35.9 526.3,34.5 543.9,33.9 561.4,32.2 578.9,31.7 596.5,30.8
-    614.0,29.8 631.6,28.4 649.1,27.5 666.7,26.6 684.2,25.6 701.8,24.8 719.3,24.0 736.8,22.9 754.4,20.8
-    771.9,19.8 789.5,19.1 807.0,18.2 824.6,17.3 842.1,16.4 859.6,15.8 877.2,14.9 894.7,13.9 912.3,12.7
-    929.8,12.0 947.4,10.8 964.9,9.6 982.5,8.8 1000.0,8.0 1000.0,120.0
+  line_points: 0.0,112.0 17.2,111.9 34.5,111.7 51.7,111.7 69.0,111.7 86.2,111.7 103.4,111.7 120.7,111.6
+    137.9,111.6 155.2,111.6 172.4,111.6 189.7,111.6 206.9,111.6 224.1,111.5 241.4,111.5 258.6,111.5 275.9,111.3
+    293.1,111.3 310.3,111.3 327.6,111.3 344.8,111.3 362.1,111.2 379.3,109.5 396.6,100.1 413.8,50.6 431.0,39.8
+    448.3,39.1 465.5,38.1 482.8,37.6 500.0,36.4 517.2,35.0 534.5,34.5 551.7,32.8 569.0,32.3 586.2,31.4
+    603.4,30.4 620.7,29.0 637.9,28.1 655.2,27.2 672.4,26.2 689.7,25.5 706.9,24.6 724.1,23.6 741.4,21.5
+    758.6,20.5 775.9,19.8 793.1,18.9 810.3,18.0 827.6,17.1 844.8,16.5 862.1,15.6 879.3,14.7 896.6,13.4
+    913.8,12.7 931.0,11.6 948.3,10.3 965.5,9.6 982.8,8.8 1000.0,8.0
+  area_points: 0,120.0 0.0,112.0 17.2,111.9 34.5,111.7 51.7,111.7 69.0,111.7 86.2,111.7 103.4,111.7 120.7,111.6
+    137.9,111.6 155.2,111.6 172.4,111.6 189.7,111.6 206.9,111.6 224.1,111.5 241.4,111.5 258.6,111.5 275.9,111.3
+    293.1,111.3 310.3,111.3 327.6,111.3 344.8,111.3 362.1,111.2 379.3,109.5 396.6,100.1 413.8,50.6 431.0,39.8
+    448.3,39.1 465.5,38.1 482.8,37.6 500.0,36.4 517.2,35.0 534.5,34.5 551.7,32.8 569.0,32.3 586.2,31.4
+    603.4,30.4 620.7,29.0 637.9,28.1 655.2,27.2 672.4,26.2 689.7,25.5 706.9,24.6 724.1,23.6 741.4,21.5
+    758.6,20.5 775.9,19.8 793.1,18.9 810.3,18.0 827.6,17.1 844.8,16.5 862.1,15.6 879.3,14.7 896.6,13.4
+    913.8,12.7 931.0,11.6 948.3,10.3 965.5,9.6 982.8,8.8 1000.0,8.0 1000.0,120.0
   head_x: 1000.0
   head_y: 8.0
-  days: 58
+  days: 59
   start_date: '2026-10-07'
-  knowledge_now: 53502
-  knowledge_gain: 40799
-  facts_gain: 40799
+  knowledge_now: 53805
+  knowledge_gain: 41102
+  facts_gain: 41102
