@@ -1,3 +1,7 @@
+- commit: b4d22e1
+  rejected_date: '2026-12-10'
+  reason: One-line machine-readable metadata correction; too small for a standalone
+    public receipt and kept in the public commit history.
 - commit: 6ee2fa1
   rejected_date: '2026-12-08'
   reason: Generated service-tape closure for the Dec 8 public record; merged into

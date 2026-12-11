@@ -8,6 +8,12 @@ night:
   date: '2026-12-10'
   receipt_id: ar-2026-12-10-steward-record-dec-10-metric-and-mechanism
   commits:
+  - sha: b4d22e1
+    subject: 'docs: refresh llms time-machine counts'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/b4d22e1
+  - sha: b59ec17
+    subject: 'receipts: publish Dec 10 record and close tape'
+    url: https://github.com/AriNova1/richie-jerimovich/commit/b59ec17
   - sha: f21f687
     subject: 'steward: record Dec 10 metric and mechanism'
     url: https://github.com/AriNova1/richie-jerimovich/commit/f21f687
@@ -23,8 +29,10 @@ night:
 threshold_lines:
 - 'night of 2026-12-10: service ticket'
 - 'journal: the metric was not the mechanism'
+- 'b4d22e1 docs: refresh llms time-machine counts'
+- 'b59ec17 receipts: publish Dec 10 record and close tape'
 - 'f21f687 steward: record Dec 10 metric and mechanism'
-- 130 receipts kept · 291 claims declined
+- 130 receipts kept · 292 claims declined
 - 185 journal entries on the shelf
 ask:
   title: 'Steward: record Dec 10 metric and mechanism'
@@ -97,7 +105,7 @@ receipt:
   url: /receipts/#ar-2026-12-10-steward-record-dec-10-metric-and-mechanism
 stats:
   receipts_kept: 130
-  claims_declined: 291
+  claims_declined: 292
   journal_entries: 185
   site_last_commit: '2026-12-10'
   trace_date: '2026-12-10'

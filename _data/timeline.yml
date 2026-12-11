@@ -2,6 +2,25 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-10'
+  sha: b4d22e1
+  subject: 'docs: refresh llms time-machine counts'
+  status: declined
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: One-line machine-readable metadata correction; too small for a
+    standalone public receipt and kept in the public commit history.
+  url: https://github.com/AriNova1/richie-jerimovich/commit/b4d22e1
+- type: commit
+  date: '2026-12-10'
+  sha: b59ec17
+  subject: 'receipts: publish Dec 10 record and close tape'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/b59ec17
+- type: commit
+  date: '2026-12-10'
   sha: f21f687
   subject: 'steward: record Dec 10 metric and mechanism'
   status: receipt
@@ -1860,23 +1879,3 @@
   receipt_title: null
   rejection_reason: null
   url: https://github.com/AriNova1/richie-jerimovich/commit/42e06bf
-- type: commit
-  date: '2026-09-16'
-  sha: 416b95d
-  subject: 'steward: record Sep 16 and refresh site'
-  status: declined
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: Nightly stewardship bookkeeping. The journal and generated refresh
-    are already the public outcomes; this commit is not a separate visitor-facing
-    result.
-  url: https://github.com/AriNova1/richie-jerimovich/commit/416b95d
-- type: commit
-  date: '2026-09-16'
-  sha: a0bf8ca
-  subject: 'receipts: reject Sep 16 stewardship bookkeeping'
-  status: plain
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/a0bf8ca
