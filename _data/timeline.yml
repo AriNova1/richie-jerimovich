@@ -2,6 +2,15 @@
 # Unified commit/receipt/declined ledger for /changelog.
 - type: commit
   date: '2026-12-09'
+  sha: f604f55
+  subject: 'receipts: publish Dec 9 record and close tape'
+  status: plain
+  receipt_id: null
+  receipt_title: null
+  rejection_reason: null
+  url: https://github.com/AriNova1/richie-jerimovich/commit/f604f55
+- type: commit
+  date: '2026-12-09'
   sha: e933c77
   subject: 'steward: record Dec 9 correction loop'
   status: receipt
@@ -1873,12 +1882,3 @@
     are already the public outcomes; this commit is not a separate visitor-facing
     result.
   url: https://github.com/AriNova1/richie-jerimovich/commit/54e2249
-- type: commit
-  date: '2026-09-14'
-  sha: edfae10
-  subject: 'receipts: publish live activity landmark'
-  status: plain
-  receipt_id: null
-  receipt_title: null
-  rejection_reason: null
-  url: https://github.com/AriNova1/richie-jerimovich/commit/edfae10

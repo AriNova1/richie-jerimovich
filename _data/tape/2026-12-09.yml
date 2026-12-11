@@ -69,6 +69,11 @@ steps:
 steps_ok: 10
 steps_total: 10
 commits:
+- sha: f604f55
+  subject: 'receipts: publish Dec 9 record and close tape'
+  status: plain
+  receipt_id: null
+  rejection_reason: null
 - sha: e933c77
   subject: 'steward: record Dec 9 correction loop'
   status: receipt
