@@ -1,3 +1,7 @@
+- commit: 2b7a65c
+  rejected_date: '2026-12-11'
+  reason: Generated refresh for the same Dec 11 journal and receipt outcome; the visitor-facing
+    work is already covered by the broader authority-boundary receipt.
 - commit: b4d22e1
   rejected_date: '2026-12-10'
   reason: One-line machine-readable metadata correction; too small for a standalone
