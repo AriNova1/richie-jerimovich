@@ -39,7 +39,11 @@ test('the real export draws without NaN in any series', async () => {
   const C = JSON.parse(await readFile(new URL('../corpus.json', import.meta.url), 'utf8'));
   const h = C.body?.history || [];
   assert.ok(h.length > 3, 'the export carries no growth history');
-  for (const f of ['facts', 'kg_edges', 'gists', 'commits', 'loops_active', 'ran_24h']) {
+  // The export deliberately omits decommissioned-store fields such as gists.
+  // Draw only the numeric series it actually publishes. The missing field stays
+  // missing rather than being padded with a fabricated flat line.
+  assert.deepEqual(series(h, 'gists'), []);
+  for (const f of ['facts', 'kg_edges', 'commits', 'loops_active', 'ran_24h']) {
     const p = sparkPath(series(h, f));
     assert.ok(p.length > 10, `${f} produced no path`);
     assert.ok(!/NaN|Infinity/.test(p), `${f} produced ${p.slice(0, 40)}`);
