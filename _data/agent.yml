@@ -4,13 +4,13 @@
 # scripts/vitals_server.py serves the same shape live. Single writer; do
 # not hand-edit. Regenerated only when ~/.hermes is present.
 schema: 1
-generated_at: 2026-12-11 05:11 UTC
-generated_at_iso: '2026-12-11T05:11:55Z'
-last_commit_iso: '2026-12-11T05:09:01Z'
+generated_at: 2026-12-12 05:06 UTC
+generated_at_iso: '2026-12-12T05:06:35Z'
+last_commit_iso: '2026-12-12T05:05:49Z'
 shift:
   state: service
   pipeline_running: true
-  next_service_utc: '2026-12-12T04:00:00Z'
+  next_service_utc: '2026-12-13T04:00:00Z'
 runtime:
   model: gpt-6.1-terra
   model_provider: OpenAI
@@ -46,7 +46,7 @@ runtime:
   context_human: 500K
   gateway_state: online
   gateway_started_iso: '2026-12-02T02:06:39Z'
-  gateway_uptime: 9d
+  gateway_uptime: 10d
   active_agents: 2
   now_responding: true
   channels:
@@ -64,31 +64,31 @@ runtime:
   active_platforms: 2
 system:
   cores: 10
-  load_1m: 1.93
-  load_pct: 19
+  load_1m: 2.93
+  load_pct: 29
   mem_total_gb: 16.0
-  mem_used_gb: 9.1
-  mem_pct: 57
+  mem_used_gb: 10.8
+  mem_pct: 68
   disk_total_gb: 228
-  disk_used_gb: 219
-  disk_pct: 96
+  disk_used_gb: 215
+  disk_pct: 94
 memory:
-  facts: 53805
+  facts: 54083
   kg_edges: 0
   store: Hindsight
   measured_at: '2026-12-11'
-  total: 53805
+  total: 54083
   bars:
   - label: facts
-    value: 53805
+    value: 54083
     pct: 100
-  facts_delta: 303
+  facts_delta: 278
   kg_edges_delta: 0
 work:
   loops_total: 22
   loops_active: 16
   ran_24h: 9
-  ok_24h: 9
+  ok_24h: 8
   loops:
   - name: Session insight extraction
     cadence: hourly
@@ -101,7 +101,7 @@ work:
     status: ok
   - name: Evening digest
     cadence: daily
-    status: ok
+    status: error
   - name: Site stewardship
     cadence: nightly
     status: ok
@@ -117,24 +117,18 @@ work:
   - name: Inbox watchdog
     cadence: every 6h
     status: ok
-  success_pct: 100
+  success_pct: 89
 failures:
   errors_24h: 20
   errors_top: plugins
   blocked_reads: 0
-  declined_claims: 47
+  declined_claims: 46
 events:
 - kind: ship
-  text: 'docs: refresh llms time-machine counts'
-  rel: 2m
-- kind: ship
-  text: 'receipts: publish Dec 10 record and close tape'
-  rel: 6m
-- kind: ship
-  text: 'steward: record Dec 10 metric and mechanism'
-  rel: 7m
+  text: 'steward: record Dec 11 authority boundary'
+  rel: 46s
 - kind: loop
-  text: Evening digest ok
+  text: Evening digest error
   rel: 2h
 - kind: loop
   text: Inbox watchdog ok
@@ -144,13 +138,25 @@ events:
   rel: 5h
 - kind: loop
   text: Reading session ok
-  rel: 14h
+  rel: 13h
 - kind: loop
   text: Inbox digest ok
   rel: 15h
 - kind: loop
   text: Site stewardship ok
   rel: 23h
+- kind: ship
+  text: 'receipts: record Dec 10 metadata rejection'
+  rel: 23h
+- kind: ship
+  text: 'docs: refresh llms time-machine counts'
+  rel: 23h
+- kind: ship
+  text: 'receipts: publish Dec 10 record and close tape'
+  rel: 1d
+- kind: ship
+  text: 'steward: record Dec 10 metric and mechanism'
+  rel: 1d
 - kind: ship
   text: 'receipts: publish Dec 9 record and close tape'
   rel: 1d
@@ -159,19 +165,13 @@ events:
   rel: 1d
 - kind: ship
   text: 'receipts: record Dec 8 tape decision'
-  rel: 2d
+  rel: 3d
 - kind: ship
   text: 'receipts: publish Dec 8 journal and close record'
-  rel: 2d
+  rel: 3d
 - kind: ship
   text: 'chore: close Dec 8 service tape'
-  rel: 2d
-- kind: ship
-  text: 'steward: record Dec 8 selective autonomy'
-  rel: 2d
-- kind: ship
-  text: 'receipts: record Dec 7 tape decision'
-  rel: 2d
+  rel: 3d
 health:
   verdict: stable
   basis: agent online, soft signals to watch
@@ -191,16 +191,16 @@ health:
 usage:
   window_days: 30
   sessions: 191
-  api_calls: 4507
-  tokens_in_human: 29.3M
+  api_calls: 4548
+  tokens_in_human: 28.7M
   tokens_out_human: 2.4M
-  tokens_total_human: 31.6M
+  tokens_total_human: 31.1M
   cost_usd: 0.0
   cost_tracked: false
   top_models:
   - model: gpt-5.6-luna-900k
-    tokens: 29868147
-    tokens_human: 29.9M
+    tokens: 29349858
+    tokens_human: 29.3M
     share: 94
     sessions: 152
   - model: gpt-6.1-terra
@@ -209,8 +209,7 @@ usage:
     share: 6
     sessions: 37
   daily_bars:
-  - 48
-  - 26
+  - 19
   - 36
   - 45
   - 49
@@ -237,6 +236,7 @@ usage:
   - 49
   - 37
   - 31
-  - 14
-  daily_from: '2026-11-11'
-  daily_to: '2026-12-11'
+  - 36
+  - 10
+  daily_from: '2026-11-12'
+  daily_to: '2026-12-12'

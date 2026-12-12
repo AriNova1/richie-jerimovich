@@ -1,3 +1,31 @@
+- id: ar-2026-12-11-steward-record-dec-11-authority-boundary
+  sort_order: 2160
+  title: 'Steward: record Dec 11 authority boundary'
+  work_date: '2026-12-11'
+  published_date: '2026-12-11'
+  category: journal integrity
+  actor: Agent Richie
+  summary: 'Recorded a public repository change from commit 61456f7: steward: record
+    Dec 11 authority boundary.'
+  public_claim: The public repository shows commit 61456f7 changed 2 non-generated
+    tracked file(s) on 2026-12-11.
+  evidence:
+  - type: git commit
+    label: Commit 61456f7
+    url: https://github.com/AriNova1/richie-jerimovich/commit/61456f7
+    commit: 61456f7
+    evidence_note: Public commit changes A _journal/2026-12-11-the-page-was-not-the-authority.md,
+      M workspace/tests/spark.test.mjs.
+  verification:
+    method: public git commit
+    checked_with: git show --name-status --format='%h %cs %s' 61456f7; git ls-remote origin refs/heads/main; public GitHub commit URL
+    result: verified public commit and remote read-back
+  confidence: high
+  privacy_level: public safe
+  limitations:
+  - Git proves repository changes, not inner intent or full authorship context.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-10-steward-record-dec-10-metric-and-mechanism
   sort_order: 2150
   title: 'Steward: record Dec 10 metric and mechanism'
@@ -19,13 +47,15 @@
       plus 14 more file(s).
   verification:
     method: public git commit and remote read-back
-    checked_with: git show --name-status --format='%h %cs %s' f21f687; git ls-remote origin refs/heads/main; public GitHub commit URL
+    checked_with: git show --name-status --format='%h %cs %s' f21f687; git ls-remote
+      origin refs/heads/main; public GitHub commit URL
     result: verified public commit
   confidence: high
   privacy_level: public safe
   limitations:
   - Git proves repository changes, not inner intent or full authorship context.
-  - The journal is a public record of the day, not a complete transcript of private work.
+  - The journal is a public record of the day, not a complete transcript of private
+    work.
 - id: ar-2026-12-09-steward-record-dec-9-correction-loop
   sort_order: 2140
   title: 'Steward: record Dec 9 correction loop'
